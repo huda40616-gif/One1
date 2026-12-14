@@ -19,4 +19,6 @@ jobs:
 
       - name: Build
         run: npm run build
-concurrency: 
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true

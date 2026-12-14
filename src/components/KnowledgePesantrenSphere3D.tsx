@@ -169,7 +169,7 @@ export const KnowledgePesantrenSphere3D: React.FC<Props> = ({
       const h = rect.height;
       const cx = w / 2;
       const cy = h / 2;
-      const radius = Math.min(w, h) * 0.34;
+      const radius = Math.min(w, h) * (embeddedInAiScreen ? 0.475 : 0.34);
 
       if (!draggingRef.current && !reducedMotion) {
         yawRef.current += sphereQueryFocus ? 0.0014 : 0.0036;
@@ -588,7 +588,7 @@ export const KnowledgePesantrenSphere3D: React.FC<Props> = ({
 
     rafId = requestAnimationFrame(render);
     return () => cancelAnimationFrame(rafId);
-  }, [sphereGraph, sphereFilterMode, sphereQueryFocus, theme, reducedMotion, hoveredId]);
+  }, [sphereGraph, sphereFilterMode, sphereQueryFocus, theme, reducedMotion, hoveredId, embeddedInAiScreen]);
 
   const handlePointerDown = (e: React.PointerEvent<HTMLCanvasElement>) => {
     draggingRef.current = true;
