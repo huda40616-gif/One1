@@ -1,0 +1,992 @@
+[
+    {
+        "id": 1,
+        "name": "Al-Fātiḥah",
+        "translate": "Pembuka",
+        "type": "Makkiyah",
+        "verse_count": 7,
+        "juz_id": 1
+    },
+    {
+        "id": 2,
+        "name": "Al-Baqarah",
+        "translate": "Sapi",
+        "type": "Madaniyah",
+        "verse_count": 286,
+        "juz_id": 1
+    },
+    {
+        "id": 3,
+        "name": "Āli ‘Imrān",
+        "translate": "Keluarga Imran",
+        "type": "Madaniyah",
+        "verse_count": 200,
+        "juz_id": 3
+    },
+    {
+        "id": 4,
+        "name": "An-Nisā'",
+        "translate": "Perempuan",
+        "type": "Madaniyah",
+        "verse_count": 176,
+        "juz_id": 4
+    },
+    {
+        "id": 5,
+        "name": "Al-Mā'idah",
+        "translate": "Hidangan",
+        "type": "Madaniyah",
+        "verse_count": 120,
+        "juz_id": 6
+    },
+    {
+        "id": 6,
+        "name": "Al-An‘ām",
+        "translate": "Binatang Ternak",
+        "type": "Makkiyah",
+        "verse_count": 165,
+        "juz_id": 7
+    },
+    {
+        "id": 7,
+        "name": "Al-A‘rāf",
+        "translate": "Tempat Tertinggi",
+        "type": "Makkiyah",
+        "verse_count": 206,
+        "juz_id": 8
+    },
+    {
+        "id": 8,
+        "name": "Al-Anfāl",
+        "translate": "Rampasan Perang",
+        "type": "Madaniyah",
+        "verse_count": 75,
+        "juz_id": 9
+    },
+    {
+        "id": 9,
+        "name": "At-Taubah",
+        "translate": "Pengampunan",
+        "type": "Madaniyah",
+        "verse_count": 129,
+        "juz_id": 10
+    },
+    {
+        "id": 10,
+        "name": "Yūnus",
+        "translate": "Yunus",
+        "type": "Makkiyah",
+        "verse_count": 109,
+        "juz_id": 11
+    },
+    {
+        "id": 11,
+        "name": "Hūd",
+        "translate": "Hud",
+        "type": "Makkiyah",
+        "verse_count": 123,
+        "juz_id": 11
+    },
+    {
+        "id": 12,
+        "name": "Yūsuf",
+        "translate": "Yusuf",
+        "type": "Makkiyah",
+        "verse_count": 111,
+        "juz_id": 12
+    },
+    {
+        "id": 13,
+        "name": "Ar-Ra‘d",
+        "translate": "Guruh",
+        "type": "Makkiyah",
+        "verse_count": 43,
+        "juz_id": 13
+    },
+    {
+        "id": 14,
+        "name": "Ibrāhīm",
+        "translate": "Ibrahim",
+        "type": "Makkiyah",
+        "verse_count": 52,
+        "juz_id": 13
+    },
+    {
+        "id": 15,
+        "name": "Al-Ḥijr",
+        "translate": "Hijr",
+        "type": "Makkiyah",
+        "verse_count": 99,
+        "juz_id": 14
+    },
+    {
+        "id": 16,
+        "name": "An-Naḥl",
+        "translate": "Lebah",
+        "type": "Makkiyah",
+        "verse_count": 128,
+        "juz_id": 14
+    },
+    {
+        "id": 17,
+        "name": "Al-Isrā'",
+        "translate": "Memperjalankan pada Malam Hari",
+        "type": "Makkiyah",
+        "verse_count": 111,
+        "juz_id": 15
+    },
+    {
+        "id": 18,
+        "name": "Al-Kahf",
+        "translate": "Gua",
+        "type": "Makkiyah",
+        "verse_count": 110,
+        "juz_id": 15
+    },
+    {
+        "id": 19,
+        "name": "Maryam",
+        "translate": "Maryam",
+        "type": "Makkiyah",
+        "verse_count": 98,
+        "juz_id": 16
+    },
+    {
+        "id": 20,
+        "name": "Ṭāhā",
+        "translate": "Taha",
+        "type": "Makkiyah",
+        "verse_count": 135,
+        "juz_id": 16,
+        "aliases": [
+            "Thaha"
+        ]
+    },
+    {
+        "id": 21,
+        "name": "Al-Anbiyā'",
+        "translate": "Para Nabi",
+        "type": "Makkiyah",
+        "verse_count": 112,
+        "juz_id": 17
+    },
+    {
+        "id": 22,
+        "name": "Al-Ḥajj",
+        "translate": "Haji",
+        "type": "Madaniyah",
+        "verse_count": 78,
+        "juz_id": 17
+    },
+    {
+        "id": 23,
+        "name": "Al-Mu'minūn",
+        "translate": "Orang-Orang Mukmin",
+        "type": "Makkiyah",
+        "verse_count": 118,
+        "juz_id": 18
+    },
+    {
+        "id": 24,
+        "name": "An-Nūr",
+        "translate": "Cahaya",
+        "type": "Madaniyah",
+        "verse_count": 64,
+        "juz_id": 18
+    },
+    {
+        "id": 25,
+        "name": "Al-Furqān",
+        "translate": "Pembeda",
+        "type": "Makkiyah",
+        "verse_count": 77,
+        "juz_id": 18
+    },
+    {
+        "id": 26,
+        "name": "Asy-Syu‘arā'",
+        "translate": "Para Penyair",
+        "type": "Makkiyah",
+        "verse_count": 227,
+        "juz_id": 19
+    },
+    {
+        "id": 27,
+        "name": "An-Naml",
+        "translate": "Semut",
+        "type": "Makkiyah",
+        "verse_count": 93,
+        "juz_id": 19
+    },
+    {
+        "id": 28,
+        "name": "Al-Qaṣaṣ",
+        "translate": "Kisah",
+        "type": "Makkiyah",
+        "verse_count": 88,
+        "juz_id": 20,
+        "aliases": [
+            "Al-Qashash"
+        ]
+    },
+    {
+        "id": 29,
+        "name": "Al-‘Ankabūt",
+        "translate": "Laba-Laba",
+        "type": "Makkiyah",
+        "verse_count": 69,
+        "juz_id": 20
+    },
+    {
+        "id": 30,
+        "name": "Ar-Rūm",
+        "translate": "Romawi",
+        "type": "Makkiyah",
+        "verse_count": 60,
+        "juz_id": 21
+    },
+    {
+        "id": 31,
+        "name": "Luqmān",
+        "translate": "Luqman",
+        "type": "Makkiyah",
+        "verse_count": 34,
+        "juz_id": 21
+    },
+    {
+        "id": 32,
+        "name": "As-Sajdah",
+        "translate": "Sajdah",
+        "type": "Makkiyah",
+        "verse_count": 30,
+        "juz_id": 21
+    },
+    {
+        "id": 33,
+        "name": "Al-Aḥzāb",
+        "translate": "Golongan Yang Bersekutu",
+        "type": "Madaniyah",
+        "verse_count": 73,
+        "juz_id": 21
+    },
+    {
+        "id": 34,
+        "name": "Saba'",
+        "translate": "Saba'",
+        "type": "Makkiyah",
+        "verse_count": 54,
+        "juz_id": 22
+    },
+    {
+        "id": 35,
+        "name": "Fāṭir",
+        "translate": "Pencipta",
+        "type": "Makkiyah",
+        "verse_count": 45,
+        "juz_id": 22,
+        "aliases": [
+            "Fathir"
+        ]
+    },
+    {
+        "id": 36,
+        "name": "Yāsīn",
+        "translate": "Yasin",
+        "type": "Makkiyah",
+        "verse_count": 83,
+        "juz_id": 22
+    },
+    {
+        "id": 37,
+        "name": "Aṣ-Ṣāffāt",
+        "translate": "Yang Berbaris-baris",
+        "type": "Makkiyah",
+        "verse_count": 182,
+        "juz_id": 23,
+        "aliases": [
+            "Ash-Shaffat"
+        ]
+    },
+    {
+        "id": 38,
+        "name": "Ṣād",
+        "translate": "Ṣād",
+        "type": "Makkiyah",
+        "verse_count": 88,
+        "juz_id": 23,
+        "aliases": [
+            "Shad"
+        ]
+    },
+    {
+        "id": 39,
+        "name": "Az-Zumar",
+        "translate": "Rombongan",
+        "type": "Makkiyah",
+        "verse_count": 75,
+        "juz_id": 23
+    },
+    {
+        "id": 40,
+        "name": "Gāfir",
+        "translate": "Maha Pengampun",
+        "type": "Makkiyah",
+        "verse_count": 85,
+        "juz_id": 24,
+        "aliases": [
+            "Ghafir"
+        ]
+    },
+    {
+        "id": 41,
+        "name": "Fuṣṣilat",
+        "translate": "Dijelaskan",
+        "type": "Makkiyah",
+        "verse_count": 54,
+        "juz_id": 24,
+        "aliases": [
+            "Fushshilat"
+        ]
+    },
+    {
+        "id": 42,
+        "name": "Asy-Syūrā",
+        "translate": "Musyawarah",
+        "type": "Makkiyah",
+        "verse_count": 53,
+        "juz_id": 25
+    },
+    {
+        "id": 43,
+        "name": "Az-Zukhruf",
+        "translate": "Perhiasan dari Emas",
+        "type": "Makkiyah",
+        "verse_count": 89,
+        "juz_id": 25
+    },
+    {
+        "id": 44,
+        "name": "Ad-Dukhān",
+        "translate": "Kabut Asap",
+        "type": "Makkiyah",
+        "verse_count": 59,
+        "juz_id": 25
+    },
+    {
+        "id": 45,
+        "name": "Al-Jāṡiyah",
+        "translate": "Berlutut",
+        "type": "Makkiyah",
+        "verse_count": 37,
+        "juz_id": 25,
+        "aliases": [
+            "Al-Jatsiyah"
+        ]
+    },
+    {
+        "id": 46,
+        "name": "Al-Aḥqāf",
+        "translate": "Ahqaf",
+        "type": "Makkiyah",
+        "verse_count": 35,
+        "juz_id": 26
+    },
+    {
+        "id": 47,
+        "name": "Muḥammad",
+        "translate": "Nabi Muhammad",
+        "type": "Madaniyah",
+        "verse_count": 38,
+        "juz_id": 26
+    },
+    {
+        "id": 48,
+        "name": "Al-Fatḥ",
+        "translate": "Kemenangan",
+        "type": "Madaniyah",
+        "verse_count": 29,
+        "juz_id": 26
+    },
+    {
+        "id": 49,
+        "name": "Al-Ḥujurāt",
+        "translate": "Kamar-Kamar",
+        "type": "Madaniyah",
+        "verse_count": 18,
+        "juz_id": 26
+    },
+    {
+        "id": 50,
+        "name": "Qāf",
+        "translate": "Qaf",
+        "type": "Makkiyah",
+        "verse_count": 45,
+        "juz_id": 26
+    },
+    {
+        "id": 51,
+        "name": "Aż-Żāriyāt",
+        "translate": "Yang Menerbangkan",
+        "type": "Makkiyah",
+        "verse_count": 60,
+        "juz_id": 26,
+        "aliases": [
+            "Adz-Dzariyat"
+        ]
+    },
+    {
+        "id": 52,
+        "name": "Aṭ-Ṭūr",
+        "translate": "Gunung",
+        "type": "Makkiyah",
+        "verse_count": 49,
+        "juz_id": 27,
+        "aliases": [
+            "At-Thur"
+        ]
+    },
+    {
+        "id": 53,
+        "name": "An-Najm",
+        "translate": "Bintang",
+        "type": "Makkiyah",
+        "verse_count": 62,
+        "juz_id": 27
+    },
+    {
+        "id": 54,
+        "name": "Al-Qamar",
+        "translate": "Bulan",
+        "type": "Makkiyah",
+        "verse_count": 55,
+        "juz_id": 27
+    },
+    {
+        "id": 55,
+        "name": "Ar-Raḥmān",
+        "translate": "Yang Maha Pengasih",
+        "type": "Makkiyah",
+        "verse_count": 78,
+        "juz_id": 27
+    },
+    {
+        "id": 56,
+        "name": "Al-Wāqi‘ah",
+        "translate": "Hari Kiamat Yang Pasti Terjadi",
+        "type": "Makkiyah",
+        "verse_count": 96,
+        "juz_id": 27
+    },
+    {
+        "id": 57,
+        "name": "Al-Ḥadīd",
+        "translate": "Besi",
+        "type": "Madaniyah",
+        "verse_count": 29,
+        "juz_id": 27
+    },
+    {
+        "id": 58,
+        "name": "Al-Mujādalah",
+        "translate": "Gugatan",
+        "type": "Madaniyah",
+        "verse_count": 22,
+        "juz_id": 28,
+        "aliases": [
+            "Al-Mujadilah"
+        ]
+    },
+    {
+        "id": 59,
+        "name": "Al-Ḥasyr",
+        "translate": "Pengusiran",
+        "type": "Madaniyah",
+        "verse_count": 24,
+        "juz_id": 28
+    },
+    {
+        "id": 60,
+        "name": "Al-Mumtaḥanah",
+        "translate": "Wanita Yang Diuji",
+        "type": "Madaniyah",
+        "verse_count": 13,
+        "juz_id": 28
+    },
+    {
+        "id": 61,
+        "name": "Aṣ-Ṣaff",
+        "translate": "Barisan",
+        "type": "Madaniyah",
+        "verse_count": 14,
+        "juz_id": 28,
+        "aliases": [
+            "Ash-Shaff"
+        ]
+    },
+    {
+        "id": 62,
+        "name": "Al-Jumu‘ah",
+        "translate": "Jumat",
+        "type": "Madaniyah",
+        "verse_count": 11,
+        "juz_id": 28
+    },
+    {
+        "id": 63,
+        "name": "Al-Munāfiqūn",
+        "translate": "Orang-Orang Munafik",
+        "type": "Madaniyah",
+        "verse_count": 11,
+        "juz_id": 28
+    },
+    {
+        "id": 64,
+        "name": "At-Tagābun",
+        "translate": "Pengungkapan Kesalahan",
+        "type": "Madaniyah",
+        "verse_count": 18,
+        "juz_id": 28,
+        "aliases": [
+            "At-Taghabun"
+        ]
+    },
+    {
+        "id": 65,
+        "name": "Aṭ-Ṭalāq",
+        "translate": "Talak",
+        "type": "Madaniyah",
+        "verse_count": 12,
+        "juz_id": 28,
+        "aliases": [
+            "At-Thalaq"
+        ]
+    },
+    {
+        "id": 66,
+        "name": "At-Taḥrīm",
+        "translate": "Pengharaman",
+        "type": "Madaniyah",
+        "verse_count": 12,
+        "juz_id": 28
+    },
+    {
+        "id": 67,
+        "name": "Al-Mulk",
+        "translate": "Kerajaan",
+        "type": "Makkiyah",
+        "verse_count": 30,
+        "juz_id": 29
+    },
+    {
+        "id": 68,
+        "name": "Al-Qalam",
+        "translate": "Pena",
+        "type": "Makkiyah",
+        "verse_count": 52,
+        "juz_id": 29
+    },
+    {
+        "id": 69,
+        "name": "Al-Ḥāqqah",
+        "translate": "Hari Kiamat Yang Pasti Datang",
+        "type": "Makkiyah",
+        "verse_count": 52,
+        "juz_id": 29
+    },
+    {
+        "id": 70,
+        "name": "Al-Ma‘ārij",
+        "translate": "Tempat-Tempat Naik",
+        "type": "Makkiyah",
+        "verse_count": 44,
+        "juz_id": 29
+    },
+    {
+        "id": 71,
+        "name": "Nūḥ",
+        "translate": "Nuh",
+        "type": "Makkiyah",
+        "verse_count": 28,
+        "juz_id": 29
+    },
+    {
+        "id": 72,
+        "name": "Al-Jinn",
+        "translate": "Jin",
+        "type": "Makkiyah",
+        "verse_count": 28,
+        "juz_id": 29
+    },
+    {
+        "id": 73,
+        "name": "Al-Muzzammil",
+        "translate": "Orang Berkelumun",
+        "type": "Makkiyah",
+        "verse_count": 20,
+        "juz_id": 29
+    },
+    {
+        "id": 74,
+        "name": "Al-Muddaṡṡir",
+        "translate": "Orang Berselimut",
+        "type": "Makkiyah",
+        "verse_count": 56,
+        "juz_id": 29,
+        "aliases": [
+            "Al-Muddatstsir"
+        ]
+    },
+    {
+        "id": 75,
+        "name": "Al-Qiyāmah",
+        "translate": "Hari Kiamat",
+        "type": "Makkiyah",
+        "verse_count": 40,
+        "juz_id": 29
+    },
+    {
+        "id": 76,
+        "name": "Al-Insān",
+        "translate": "Manusia",
+        "type": "Madaniyah",
+        "verse_count": 31,
+        "juz_id": 29
+    },
+    {
+        "id": 77,
+        "name": "Al-Mursalāt",
+        "translate": "Malaikat Yang Diutus",
+        "type": "Makkiyah",
+        "verse_count": 50,
+        "juz_id": 29
+    },
+    {
+        "id": 78,
+        "name": "An-Naba'",
+        "translate": "Berita",
+        "type": "Makkiyah",
+        "verse_count": 40,
+        "juz_id": 30
+    },
+    {
+        "id": 79,
+        "name": "An-Nāzi‘āt",
+        "translate": "Yang Mencabut Dengan Keras",
+        "type": "Makkiyah",
+        "verse_count": 46,
+        "juz_id": 30
+    },
+    {
+        "id": 80,
+        "name": "‘Abasa",
+        "translate": "Berwajah Masam",
+        "type": "Makkiyah",
+        "verse_count": 42,
+        "juz_id": 30
+    },
+    {
+        "id": 81,
+        "name": "At-Takwīr",
+        "translate": "Penggulungan",
+        "type": "Makkiyah",
+        "verse_count": 29,
+        "juz_id": 30
+    },
+    {
+        "id": 82,
+        "name": "Al-Infiṭār",
+        "translate": "Terbelah",
+        "type": "Makkiyah",
+        "verse_count": 19,
+        "juz_id": 30,
+        "aliases": [
+            "Al-Infithar"
+        ]
+    },
+    {
+        "id": 83,
+        "name": "Al-Muṭaffifīn",
+        "translate": "Orang-Orang Yang Curang",
+        "type": "Makkiyah",
+        "verse_count": 36,
+        "juz_id": 30,
+        "aliases": [
+            "Al-Muthaffifin"
+        ]
+    },
+    {
+        "id": 84,
+        "name": "Al-Insyiqāq",
+        "translate": "Terbelah",
+        "type": "Makkiyah",
+        "verse_count": 25,
+        "juz_id": 30
+    },
+    {
+        "id": 85,
+        "name": "Al-Burūj",
+        "translate": "Gugusan Bintang",
+        "type": "Makkiyah",
+        "verse_count": 22,
+        "juz_id": 30
+    },
+    {
+        "id": 86,
+        "name": "Aṭ-Ṭāriq",
+        "translate": "Yang Datang Pada Malam Hari",
+        "type": "Makkiyah",
+        "verse_count": 17,
+        "juz_id": 30,
+        "aliases": [
+            "At-Thariq"
+        ]
+    },
+    {
+        "id": 87,
+        "name": "Al-A‘lā",
+        "translate": "Yang Maha Tinggi",
+        "type": "Makkiyah",
+        "verse_count": 19,
+        "juz_id": 30
+    },
+    {
+        "id": 88,
+        "name": "Al-Gāsyiyah",
+        "translate": "Hari Kiamat Yang Menghilangkan Kesadaran",
+        "type": "Makkiyah",
+        "verse_count": 26,
+        "juz_id": 30,
+        "aliases": [
+            "Al-Ghasyiyah"
+        ]
+    },
+    {
+        "id": 89,
+        "name": "Al-Fajr",
+        "translate": "Fajar",
+        "type": "Makkiyah",
+        "verse_count": 30,
+        "juz_id": 30
+    },
+    {
+        "id": 90,
+        "name": "Al-Balad",
+        "translate": "Negeri",
+        "type": "Makkiyah",
+        "verse_count": 20,
+        "juz_id": 30
+    },
+    {
+        "id": 91,
+        "name": "Asy-Syams",
+        "translate": "Matahari",
+        "type": "Makkiyah",
+        "verse_count": 15,
+        "juz_id": 30
+    },
+    {
+        "id": 92,
+        "name": "Al-Lail",
+        "translate": "Malam",
+        "type": "Makkiyah",
+        "verse_count": 21,
+        "juz_id": 30
+    },
+    {
+        "id": 93,
+        "name": "Aḍ-Ḍuḥā",
+        "translate": "Duha",
+        "type": "Makkiyah",
+        "verse_count": 11,
+        "juz_id": 30,
+        "aliases": [
+            "Adh-Dhuha"
+        ]
+    },
+    {
+        "id": 94,
+        "name": "Asy-Syarḥ",
+        "translate": "Pelapangan",
+        "type": "Makkiyah",
+        "verse_count": 8,
+        "juz_id": 30,
+        "aliases": [
+            "Al-Insyirah"
+        ]
+    },
+    {
+        "id": 95,
+        "name": "At-Tīn",
+        "translate": "Buah Tin",
+        "type": "Makkiyah",
+        "verse_count": 8,
+        "juz_id": 30
+    },
+    {
+        "id": 96,
+        "name": "Al-‘Alaq",
+        "translate": "Segumpal Darah",
+        "type": "Makkiyah",
+        "verse_count": 19,
+        "juz_id": 30
+    },
+    {
+        "id": 97,
+        "name": "Al-Qadr",
+        "translate": "Kemuliaan",
+        "type": "Makkiyah",
+        "verse_count": 5,
+        "juz_id": 30
+    },
+    {
+        "id": 98,
+        "name": "Al-Bayyinah",
+        "translate": "Bukti Nyata",
+        "type": "Madaniyah",
+        "verse_count": 8,
+        "juz_id": 30
+    },
+    {
+        "id": 99,
+        "name": "Az-Zalzalah",
+        "translate": "Guncangan",
+        "type": "Madaniyah",
+        "verse_count": 8,
+        "juz_id": 30
+    },
+    {
+        "id": 100,
+        "name": "Al-‘Ādiyāt",
+        "translate": "Kuda Perang Yang Berlari Kencang",
+        "type": "Makkiyah",
+        "verse_count": 11,
+        "juz_id": 30
+    },
+    {
+        "id": 101,
+        "name": "Al-Qāri‘ah",
+        "translate": "Hari Kiamat Yang Menggetarkan",
+        "type": "Makkiyah",
+        "verse_count": 11,
+        "juz_id": 30
+    },
+    {
+        "id": 102,
+        "name": "At-Takāṡur",
+        "translate": "Berbangga-Bangga Dalam Memperbanyak Dunia",
+        "type": "Makkiyah",
+        "verse_count": 8,
+        "juz_id": 30,
+        "aliases": [
+            "At-Takatsur"
+        ]
+    },
+    {
+        "id": 103,
+        "name": "Al-‘Aṣr",
+        "translate": "Masa",
+        "type": "Makkiyah",
+        "verse_count": 3,
+        "juz_id": 30,
+        "aliases": [
+            "Al-'Ashr"
+        ]
+    },
+    {
+        "id": 104,
+        "name": "Al-Humazah",
+        "translate": "Pengumpat",
+        "type": "Makkiyah",
+        "verse_count": 9,
+        "juz_id": 30
+    },
+    {
+        "id": 105,
+        "name": "Al-Fīl",
+        "translate": "Gajah",
+        "type": "Makkiyah",
+        "verse_count": 5,
+        "juz_id": 30
+    },
+    {
+        "id": 106,
+        "name": "Quraisy",
+        "translate": "Orang Quraisy",
+        "type": "Makkiyah",
+        "verse_count": 4,
+        "juz_id": 30
+    },
+    {
+        "id": 107,
+        "name": "Al-Mā‘ūn",
+        "translate": "Bantuan",
+        "type": "Makkiyah",
+        "verse_count": 7,
+        "juz_id": 30
+    },
+    {
+        "id": 108,
+        "name": "Al-Kauṡar",
+        "translate": "Nikmat Yang Banyak",
+        "type": "Makkiyah",
+        "verse_count": 3,
+        "juz_id": 30,
+        "aliases": [
+            "Al-Kautsar"
+        ]
+    },
+    {
+        "id": 109,
+        "name": "Al-Kāfirūn",
+        "translate": "Orang-Orang Kafir",
+        "type": "Makkiyah",
+        "verse_count": 6,
+        "juz_id": 30
+    },
+    {
+        "id": 110,
+        "name": "An-Naṣr",
+        "translate": "Pertolongan",
+        "type": "Madaniyah",
+        "verse_count": 3,
+        "juz_id": 30,
+        "aliases": [
+            "An-Nashr"
+        ]
+    },
+    {
+        "id": 111,
+        "name": "Al-Lahab",
+        "translate": "Gejolak Api",
+        "type": "Makkiyah",
+        "verse_count": 5,
+        "juz_id": 30
+    },
+    {
+        "id": 112,
+        "name": "Al-Ikhlāṣ",
+        "translate": "Ikhlas",
+        "type": "Makkiyah",
+        "verse_count": 4,
+        "juz_id": 30,
+        "aliases": [
+            "Al-Ikhlash"
+        ]
+    },
+    {
+        "id": 113,
+        "name": "Al-Falaq",
+        "translate": "Fajar",
+        "type": "Madaniyah",
+        "verse_count": 5,
+        "juz_id": 30
+    },
+    {
+        "id": 114,
+        "name": "An-Nās",
+        "translate": "Manusia",
+        "type": "Madaniyah",
+        "verse_count": 6,
+        "juz_id": 30
+    }
+]

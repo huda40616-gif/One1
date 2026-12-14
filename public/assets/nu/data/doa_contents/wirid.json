@@ -1,0 +1,1641 @@
+{
+  "48": [
+    {
+      "id": "wirid_fardhu_1",
+      "order": 1,
+      "title": "Istighfar Bakda Shalat Fardhu",
+      "arabic": "أَسْتَغْفِرُ اللّٰهَ الْعَظِـيْمَ الَّذِيْ لَا إِلٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّوْمُ وَأَتُوْبُ إِلَيْهِ",
+      "latin": "Astaghfirullâhal ‘adhîmalladzî lâ ilâha illâ huwal ḫayyul qayyûmu wa atûbu ilaihi.",
+      "translation": "Aku memohon ampun kepada Allah Yang Maha Agung, yang tiada tuhan selain Dia Yang Maha Hidup lagi Maha Mengurus segala sesuatu, dan aku bertaubat kepada-Nya.",
+      "repeatCount": 3
+    },
+    {
+      "id": "wirid_fardhu_2",
+      "order": 2,
+      "title": "Dzikir Tauhid & Penyerahan Diri",
+      "arabic": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيْكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِيْ وَيُمِيْتُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ",
+      "latin": "Lâ ilâha illallâhu waḫdahu lâ syarîka lahu, lahul mulku wa lahul ḫamdu yuḫyî wa yumîtu wa huwa ‘alâ kulli syai’in qadîr.",
+      "translation": "Tiada tuhan selain Allah Yang Maha Esa, tiada sekutu bagi-Nya. Bagi-Nya segala kerajaan dan bagi-Nya segala puji. Dialah yang menghidupkan dan mematikan, dan Dia Maha Kuasa atas segala sesuatu.",
+      "repeatCount": 3
+    },
+    {
+      "id": "wirid_fardhu_3",
+      "order": 3,
+      "title": "Doa Perlindungan dari Api Neraka (Subuh & Maghrib 7x)",
+      "arabic": "اَللّٰهُمَّ أَجِرْنَا مِنَ النَّارِ",
+      "latin": "Allâhumma ajirnâ minan-nâr.",
+      "translation": "Ya Allah, lindungilah kami dari siksa api neraka.",
+      "repeatCount": 7
+    },
+    {
+      "id": "wirid_fardhu_4",
+      "order": 4,
+      "title": "Doa Keselamatan (Allahumma Antas Salam)",
+      "arabic": "اَللّٰهُمَّ أَنْتَ السَّلَامُ وَمِنْكَ السَّلَامُ وَإِلَيْكَ يَعُوْدُ السَّلَامُ فَحَيِّنَا رَبَّنَا بِالسَّلَامِ وَأَدْخِلْنَا الْجَنَّةَ دَارَ السَّلَامِ تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+      "latin": "Allâhumma antas-salâmu wa minkas-salâmu wa ilaika ya‘ûdus-salâmu faḫayyinâ rabbanâ bis-salâmi wa adkhilnal-jannata dâras-salâm, tabârakta rabbanâ wa ta‘âlaita yâ dzal jalâli wal ikrâm.",
+      "translation": "Ya Allah, Engkau Maha Sejahtera, dari-Mu kesejahteraan, dan kepada-Mu kesejahteraan kembali. Hidupkanlah kami dengan sejahtera dan masukkan kami ke surga Darussalam. Maha Berkah dan Maha Tinggi Engkau wahai Pemilik Keagungan dan Kemuliaan.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirid_fardhu_5",
+      "order": 5,
+      "title": "Doa Kemuliaan Takdir & Ketundukan",
+      "arabic": "اَللّٰهُمَّ لَا مَانِعَ لِمَا أَعْطَيْتَ وَلَا مُعْطِيَ لِمَا مَنَعْتَ وَلَا رَآدَّ لِمَا قَضَيْتَ وَلَا يَنْفَعُ ذَا الْجَدِّ مِنْكَ الْجَدُّ",
+      "latin": "Allâhumma lâ mâni‘a limâ a‘thaita wa lâ mu‘thiya limâ mana‘ta wa lâ râdda limâ qadlaita wa lâ yanfa‘u dzal jaddi minkal jaddu.",
+      "translation": "Ya Allah, tiada yang dapat menghalangi apa yang Engkau berikan, tiada yang dapat memberi apa yang Engkau halangi, tiada yang dapat menolak ketetapan-Mu, dan kekayaan tidak memberi manfaat bagi pemiliknya di hadapan siksa-Mu.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirid_fardhu_6",
+      "order": 6,
+      "title": "Doa Pertolongan dalam Dzikir, Syukur & Ibadah",
+      "arabic": "اَللّٰهُمَّ أَعِنِّيْ عَلٰى ذِكْرِكَ وَشُكْرِكَ وَحُسْنِ عِبَادَتِكَ",
+      "latin": "Allâhumma a‘innî ‘alâ dzikrika wa syukrika wa ḫusni ‘ibâdatik.",
+      "translation": "Ya Allah, tolonglah aku agar senantiasa mengingat-Mu, bersyukur kepada-Mu, dan memperbagus ibadah kepada-Mu.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirid_fardhu_7",
+      "order": 7,
+      "title": "Membaca Surat Al-Fatihah",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝ اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ ۝ الرَّحْمٰنِ الرَّحِيْمِ ۝ مَالِكِ يَوْمِ الدِّيْنِ ۝ إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِيْنُ ۝ اِهْدِنَا الصِّرَاطَ الْمُسْتَقِيْمَ ۝ صِرَاطَ الَّذِيْنَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوْبِ عَلَيْهِمْ وَلَا الضَّالِّيْنَ",
+      "latin": "Bismillâhir-raḫmânir-raḫîm. Al-ḫamdulillâhi rabbil-‘âlamîn. Ar-raḫmânir-raḫîm. Mâliki yaumid-dîn. Iyyâka na‘budu wa iyyâka nasta‘în. Ihdinaṣ-ṣirâṭal-mustaqîm. Ṣirâṭal-ladzîna an‘amta ‘alaihim ghairil-maghḍûbi ‘alaihim wa laḍ-ḍâllîn.",
+      "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Segala puji bagi Allah Tuhan semesta alam. Yang Maha Pengasih lagi Maha Penyayang. Pemilik hari pembalasan. Hanya kepada Engkau kami menyembah dan hanya kepada Engkau kami memohon pertolongan. Tunjukilah kami jalan yang lurus, yaitu jalan orang-orang yang telah Engkau beri nikmat, bukan jalan mereka yang dimurkai dan bukan pula jalan mereka yang sesat.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirid_fardhu_8",
+      "order": 8,
+      "title": "Ayat Kursi (QS. Al-Baqarah: 255)",
+      "arabic": "اللّٰهُ لَا إِلٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّوْمُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَّلَا نَوْمٌ ۗ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِيْ يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيْهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيْطُوْنَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَؤُوْدُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيْمُ",
+      "latin": "Allâhu lâ ilâha illâ huwal-ḫayyul-qayyûm, lâ ta’khudzuhû sinatuw wa lâ naum, lahû mâ fis-samâwâti wa mâ fil-arḍ, man dzal-ladzî yasyfa‘u ‘indahû illâ bi’idznih, ya‘lamu mâ baina aidîhim wa mâ khalfahum, wa lâ yuḫîṭûna bisyai’im min ‘ilmihî illâ bimâ syâ’, wasi‘a kursiyyuhus-samâwâti wal-arḍ, wa lâ ya’ûduhû ḫifẓuhumâ, wa huwal-‘aliyyul-‘aẓîm.",
+      "translation": "Allah, tidak ada tuhan selain Dia Yang Maha Hidup dan terus menerus mengurus makhluk-Nya; tidak mengantuk dan tidak tidur. Milik-Nya apa yang di langit dan di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang di hadapan dan di belakang mereka, dan mereka tidak mengetahui sesuatu pun dari ilmu-Nya kecuali apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi. Dan Dia tidak merasa berat memelihara keduanya, dan Dia Maha Tinggi lagi Maha Agung.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirid_fardhu_9",
+      "order": 9,
+      "title": "Syahadat Tauhid & Qulillâhumma Mâlikal Mulk",
+      "arabic": "شَهِدَ اللّٰهُ أَنَّهُ لَا إِلٰهَ إِلَّا هُوَ وَالْمَلَائِكَةُ وَأُولُو الْعِلْمِ قَائِمًا بِالْقِسْطِ ۚ لَا إِلٰهَ إِلَّا هُوَ الْعَزِيْزُ الْحَكِيْمُ ۝ قُلِ اللّٰهُمَّ مَالِكَ الْمُلْكِ تُؤْتِي الْمُلْكَ مَنْ تَشَاءُ وَتَنْزِعُ الْمُلْكَ مِمَّنْ تَشَاءُ وَتُعِزُّ مَنْ تَشَاءُ وَتُذِلُّ مَنْ تَشَاءُ ۖ بِيَدِكَ الْخَيْرُ ۖ إِنَّكَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ",
+      "latin": "Syahidallâhu annahû lâ ilâha illâ huwa wal-malâ’ikatu wa ulul-‘ilmi qâ’imam bil-qisṭ, lâ ilâha illâ huwal-‘azîzul-ḫakîm. Qulillâhumma mâlikal-mulki tu’til-mulka man tasyâ’u wa tanzi‘ul-mulka mimman tasyâ’u wa tu‘izzu man tasyâ’u wa tudzillu man tasyâ’, biyadikal-khair, innaka ‘alâ kulli syai’in qadîr.",
+      "translation": "Allah menyatakan bahwa tidak ada tuhan selain Dia; demikian pula para malaikat dan orang berilmu yang menegakkan keadilan. Katakanlah: Wahai Tuhan pemilik kekuasaan, Engkau berikan kekuasaan kepada siapa pun yang Engkau kehendaki dan Engkau cabut dari siapa pun yang Engkau kehendaki. Di tangan-Mu segala kebaikan; sungguh Engkau Maha Kuasa atas segala sesuatu.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirid_fardhu_10",
+      "order": 10,
+      "title": "Pembuka Tasbih (Ilâhî Yâ Rabbî)",
+      "arabic": "إِلٰهِيْ يَا رَبِّيْ أَنْتَ مَوْلَانَا",
+      "latin": "Ilâhî yâ rabbî anta maulânâ.",
+      "translation": "Wahai Tuhanku, Engkaulah Pelindung kami.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirid_fardhu_11",
+      "order": 11,
+      "title": "Tasbih (Subhânallâh)",
+      "arabic": "سُبْحَانَ اللّٰهِ",
+      "latin": "Subḫânallâh.",
+      "translation": "Maha Suci Allah.",
+      "repeatCount": 33
+    },
+    {
+      "id": "wirid_fardhu_12",
+      "order": 12,
+      "title": "Tahmid (Alhamdulillâh)",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ",
+      "latin": "Al-ḫamdulillâh.",
+      "translation": "Segala puji bagi Allah.",
+      "repeatCount": 33
+    },
+    {
+      "id": "wirid_fardhu_13",
+      "order": 13,
+      "title": "Takbir (Allâhu Akbar)",
+      "arabic": "اَللّٰهُ أَكْبَرُ",
+      "latin": "Allâhu Akbar.",
+      "translation": "Allah Maha Besar.",
+      "repeatCount": 33
+    },
+    {
+      "id": "wirid_fardhu_14",
+      "order": 14,
+      "title": "Penyempurna Tasbih ke-100 & Hauqalah",
+      "arabic": "اَللّٰهُ أَكْبَرُ كَبِيْرًا وَالْحَمْدُ لِلّٰهِ كَثِيْرًا وَسُبْحَانَ اللّٰهِ بُكْرَةً وَأَصِيْلًا، لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيْكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِيْ وَيُمِيْتُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ، وَلَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيْمِ",
+      "latin": "Allâhu akbar kabîran wal-ḫamdulillâhi katsîran wa subḫânallâhi bukratan wa aṣîlâ. Lâ ilâha illallâhu waḫdahû lâ syarîka lah, lahul-mulku wa lahul-ḫamdu yuḫyî wa yumîtu wa huwa ‘alâ kulli syai’in qadîr. Wa lâ ḫaula wa lâ quwwata illâ billâhil-‘aliyyil-‘aẓîm.",
+      "translation": "Allah Maha Besar dengan segala kebesaran, segala puji bagi Allah dengan pujian yang banyak, dan Maha Suci Allah di waktu pagi dan petang. Tiada tuhan selain Allah Yang Maha Esa, dan tiada daya serta kekuatan kecuali dengan pertolongan Allah Yang Maha Tinggi lagi Maha Agung.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirid_fardhu_15",
+      "order": 15,
+      "title": "Tahlil Penutup Wirid",
+      "arabic": "أَفْضَلُ الذِّكْرِ فَاعْلَمْ أَنَّهُ لَا إِلٰهَ إِلَّا اللّٰهُ حَيٌّ مَوْجُوْدٌ، لَا إِلٰهَ إِلَّا اللّٰهُ حَيٌّ مَعْبُوْدٌ، لَا إِلٰهَ إِلَّا اللّٰهُ حَيٌّ بَاقٍ، لَا إِلٰهَ إِلَّا اللّٰهُ",
+      "latin": "Afḍaludz-dzikri fa‘lam annahû lâ ilâha illallâhu ḫayyum maujûd, lâ ilâha illallâhu ḫayyum ma‘bûd, lâ ilâha illallâhu ḫayyum bâqin, lâ ilâha illallâh.",
+      "translation": "Ketahuilah bahwa dzikir paling utama adalah Lâ ilâha illallâh, Dia Yang Maha Hidup lagi Maha Ada, Yang Maha Hidup lagi Disembah, Yang Maha Hidup lagi Kekal.",
+      "repeatCount": 3
+    },
+    {
+      "id": "wirid_fardhu_16",
+      "order": 16,
+      "title": "Shalawat & Doa Penutup Wirid Bakda Shalat",
+      "arabic": "وَصَلَّى اللّٰهُ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى آلِهِ وَصَحْبِهِ وَسَلَّمَ، اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ، اَللّٰهُمَّ تَقَبَّلْ مِنَّا صَلَاتَنَا وَدُعَاءَنَا إِنَّكَ أَنْتَ السَّمِيْعُ الْعَلِيْمُ",
+      "latin": "Wa ṣallallâhu ‘alâ sayyidinâ Muḫammadin wa ‘alâ âlihî wa ṣaḫbihî wa sallam. Al-ḫamdulillâhi rabbil-‘âlamîn. Allâhumma taqabbal minnâ ṣalâtanâ wa du‘â’anâ innaka antas-samî‘ul-‘alîm.",
+      "translation": "Semoga shalawat dan salam tercurah kepada junjungan kami Nabi Muhammad, keluarga, dan sahabatnya. Segala puji bagi Allah Tuhan semesta alam. Ya Allah, terimalah shalat dan doa kami, sungguh Engkau Maha Mendengar lagi Maha Mengetahui.",
+      "repeatCount": 1
+    }
+  ],
+  "49": [
+    {
+      "id": "wirdul_pagi_1",
+      "order": 1,
+      "title": "Surat Al-Ikhlas, Al-Falaq & An-Nas",
+      "arabic": "قُلْ هُوَ اللّٰهُ أَحَدٌ ۝ قُلْ أَعُوْذُ بِرَبِّ الْفَلَقِ ۝ قُلْ أَعُوْذُ بِرَبِّ النَّاسِ",
+      "latin": "Qul huwallâhu aḫad... Qul a‘ûdzu birabbil-falaq... Qul a‘ûdzu birabbin-nâs...",
+      "translation": "Membaca Surat Al-Ikhlas, Al-Falaq, dan An-Nas masing-masing tiga kali sebagai benteng penjagaan di pagi hari.",
+      "repeatCount": 3
+    },
+    {
+      "id": "wirdul_pagi_2",
+      "order": 2,
+      "title": "Doa Perlindungan Pagi dari Gangguan Makhluk",
+      "arabic": "رَبِّ أَعُوْذُ بِكَ مِنْ هَمَزَاتِ الشَّيَاطِيْنِ وَأَعُوْذُ بِكَ رَبِّ أَنْ يَحْضُرُوْنِ",
+      "latin": "Rabbi a‘ûdzu bika min hamazâtisy-syayâṭîni wa a‘ûdzu bika rabbi ay-yaḫḍurûn.",
+      "translation": "Ya Tuhanku, aku berlindung kepada-Mu dari bisikan-bisikan setan dan aku berlindung kepada-Mu agar mereka tidak mendekatiku.",
+      "repeatCount": 3
+    },
+    {
+      "id": "wirdul_pagi_3",
+      "order": 3,
+      "title": "Dzikir Pagi (Ashbahnâ wa Ashbahal Mulku)",
+      "arabic": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلّٰهِ وَالْحَمْدُ لِلّٰهِ، لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيْكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ",
+      "latin": "Aṣbaḫnâ wa aṣbaḫal-mulku lillâhi wal-ḫamdulillâh, lâ ilâha illallâhu waḫdahû lâ syarîka lah, lahul-mulku wa lahul-ḫamdu wa huwa ‘alâ kulli syai’in qadîr.",
+      "translation": "Kami berpagi hari dan kerajaan semesta tetap milik Allah, segala puji bagi Allah. Tiada tuhan selain Allah Yang Maha Esa dan Maha Kuasa atas segala sesuatu.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirdul_pagi_4",
+      "order": 4,
+      "title": "Dzikir Penjagaan Diri (Bismillâhilladzî Lâ Yaḍurru)",
+      "arabic": "بِسْمِ اللّٰهِ الَّذِيْ لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيْعُ الْعَلِيْمُ",
+      "latin": "Bismillâhil-ladzî lâ yaḍurru ma‘asmihî syai’un fil-arḍi wa lâ fis-samâ’i wa huwas-samî‘ul-‘alîm.",
+      "translation": "Dengan nama Allah yang bersama nama-Nya tidak ada sesuatu pun di bumi dan di langit yang dapat membahayakan, dan Dia Maha Mendengar lagi Maha Mengetahui.",
+      "repeatCount": 3
+    },
+    {
+      "id": "wirdul_pagi_5",
+      "order": 5,
+      "title": "Ikrar Ridha kepada Allah, Islam & Nabi Muhammad",
+      "arabic": "رَضِيْتُ بِاللّٰهِ رَبًّا، وَبِالْإِسْلَامِ دِيْنًا، وَبِمُحَمَّدٍ نَبِيًّا وَرَسُوْلًا",
+      "latin": "Raḍîtu billâhi rabban, wa bil-islâmi dînan, wa bi-Muḫammadin nabiyyan wa rasûlâ.",
+      "translation": "Aku ridha Allah sebagai Tuhanku, Islam sebagai agamaku, dan Nabi Muhammad sebagai nabi serta rasul-Nya.",
+      "repeatCount": 3
+    },
+    {
+      "id": "wirdul_pagi_6",
+      "order": 6,
+      "title": "Hasbiyallâhu Lâ Ilâha Illâ Huwa",
+      "arabic": "حَسْبِيَ اللّٰهُ لَا إِلٰهَ إِلَّا هُوَ عَلَيْهِ تَوَكَّلْتُ وَهُوَ رَبُّ الْعَرْشِ الْعَظِيْمِ",
+      "latin": "Ḫasbiyallâhu lâ ilâha illâ huwa ‘alaihi tawakkaltu wa huwa rabbul-‘arsyil-‘aẓîm.",
+      "translation": "Cukuplah Allah bagiku, tiada tuhan selain Dia. Hanya kepada-Nya aku bertawakal dan Dia adalah Tuhan Pemilik ‘Arsy yang agung.",
+      "repeatCount": 7
+    }
+  ],
+  "50": [
+    {
+      "id": "wirdul_petang_1",
+      "order": 1,
+      "title": "Dzikir Petang (Amsainâ wa Amsal Mulku)",
+      "arabic": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلّٰهِ وَالْحَمْدُ لِلّٰهِ، لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيْكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ",
+      "latin": "Amsainâ wa amsal-mulku lillâhi wal-ḫamdulillâh, lâ ilâha illallâhu waḫdahû lâ syarîka lah, lahul-mulku wa lahul-ḫamdu wa huwa ‘alâ kulli syai’in qadîr.",
+      "translation": "Kami memasuki waktu petang dan kerajaan semesta tetap milik Allah, segala puji bagi Allah. Tiada tuhan selain Allah Yang Maha Esa lagi Maha Kuasa.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirdul_petang_2",
+      "order": 2,
+      "title": "Dzikir Penyerahan Petang (Allâhumma Bika Amsainâ)",
+      "arabic": "اَللّٰهُمَّ بِكَ أَمْسَيْنَا وَبِكَ أَصْبَحْنَا وَبِكَ نَحْيَا وَبِكَ نَمُوْتُ وَإِلَيْكَ الْمَصِيْرُ",
+      "latin": "Allâhumma bika amsainâ wa bika aṣbaḫnâ wa bika naḫyâ wa bika namûtu wa ilaikal-maṣîr.",
+      "translation": "Ya Allah, dengan rahmat-Mu kami memasuki petang dan pagi, dengan-Mu kami hidup dan mati, serta kepada-Mu tempat kembali.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirdul_petang_3",
+      "order": 3,
+      "title": "Sayyidul Istighfar Petang",
+      "arabic": "اَللّٰهُمَّ أَنْتَ رَبِّيْ لَا إِلٰهَ إِلَّا أَنْتَ خَلَقْتَنِيْ وَأَنَا عَبْدُكَ وَأَنَا عَلٰى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوْذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوْءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوْءُ بِذَنْبِيْ فَاغْفِرْ لِيْ فَإِنَّهُ لَا يَغْفِرُ الذُّنُوْبَ إِلَّا أَنْتَ",
+      "latin": "Allâhumma anta rabbî lâ ilâha illâ anta khalaqtanî wa ana ‘abduka wa ana ‘alâ ‘ahdika wa wa‘dika mastaṭa‘tu, a‘ûdzu bika min syarri mâ ṣana‘tu, abû’u laka bini‘matika ‘alayya wa abû’u bidzanbî faghfirlî fa’innahû lâ yaghfirudz-dzunûba illâ anta.",
+      "translation": "Ya Allah, Engkau Tuhanku, tiada tuhan selain Engkau. Engkau menciptakanku dan aku hamba-Mu. Aku mengakui nikmat-Mu atasku dan mengakui dosaku, maka ampunilah aku karena tiada yang mengampuni dosa selain Engkau.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirdul_petang_4",
+      "order": 4,
+      "title": "Tasbih & Istighfar Petang",
+      "arabic": "سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ، سُبْحَانَ اللّٰهِ الْعَظِيْمِ",
+      "latin": "Subḫânallâhi wa biḫamdihî, subḫânallâhil-‘aẓîm.",
+      "translation": "Maha Suci Allah dengan segala puji-Nya, Maha Suci Allah Yang Maha Agung.",
+      "repeatCount": 33
+    }
+  ],
+  "51": [
+    {
+      "id": "wirid_subuh_1",
+      "order": 1,
+      "title": "Dzikir Tasbih Sebelum Shalat Subuh (Sunnah Qabliyah Subuh)",
+      "arabic": "سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ، سُبْحَانَ اللّٰهِ الْعَظِيْمِ، أَسْتَغْفِرُ اللّٰهَ",
+      "latin": "Subḫânallâhi wa biḫamdihî, subḫânallâhil-‘aẓîm, astaghfirullâh.",
+      "translation": "Maha Suci Allah dengan memuji-Nya, Maha Suci Allah Yang Maha Agung, aku memohon ampun kepada Allah.",
+      "repeatCount": 100
+    },
+    {
+      "id": "wirid_subuh_2",
+      "order": 2,
+      "title": "Doa Kebaikan Hati & Rezeki Sebelum Subuh",
+      "arabic": "يَا حَيُّ يَا قَيُّوْمُ لَا إِلٰهَ إِلَّا أَنْتَ أَسْأَلُكَ أَنْ تُحْيِيَ قَلْبِيْ بِنُوْرِ مَعْرِفَتِكَ أَبَدًا",
+      "latin": "Yâ ḫayyu yâ qayyûmu lâ ilâha illâ anta as’aluka an tuḫyiya qalbî binûri ma‘rifatika abadâ.",
+      "translation": "Wahai Yang Maha Hidup dan Maha Mengurus makhluk, tiada tuhan selain Engkau, aku memohon agar Engkau hidupkan hatiku dengan cahaya makrifat kepada-Mu selamanya.",
+      "repeatCount": 40
+    }
+  ],
+  "52": [
+    {
+      "id": "wirid_tidur_1",
+      "order": 1,
+      "title": "Ayat Kursi & Dua Ayat Terakhir Al-Baqarah",
+      "arabic": "آمَنَ الرَّسُوْلُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُوْنَ ۚ كُلٌّ آمَنَ بِاللّٰهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ",
+      "latin": "Âmanar-rasûlu bimâ unzila ilaihi mir-rabbihî wal-mu’minûn, kullun âmana billâhi wa malâ’ikatihî wa kutubihî wa rusulih...",
+      "translation": "Rasul beriman kepada apa yang diturunkan kepadanya dari Tuhannya, demikian pula orang-orang yang beriman; semuanya beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, dan rasul-rasul-Nya.",
+      "repeatCount": 1
+    },
+    {
+      "id": "wirid_tidur_2",
+      "order": 2,
+      "title": "Tasbih Fatimah Sebelum Tidur (33x, 33x, 34x)",
+      "arabic": "سُبْحَانَ اللّٰهِ (٣٣) — اَلْحَمْدُ لِلّٰهِ (٣٣) — اَللّٰهُ أَكْبَرُ (٣٤)",
+      "latin": "Subḫânallâh (33x) — Al-ḫamdulillâh (33x) — Allâhu Akbar (34x).",
+      "translation": "Maha Suci Allah (33x), Segala puji bagi Allah (33x), Allah Maha Besar (34x).",
+      "repeatCount": 33
+    },
+    {
+      "id": "wirid_tidur_3",
+      "order": 3,
+      "title": "Doa Hendak Tidur",
+      "arabic": "بِسْمِكَ اللّٰهُمَّ أَحْيَا وَبِسْمِكَ أَمُوْتُ",
+      "latin": "Bismikallâhumma aḫyâ wa bismika amût.",
+      "translation": "Dengan nama-Mu ya Allah aku hidup, dan dengan nama-Mu aku mati.",
+      "repeatCount": 1
+    }
+  ],
+  "53": [
+    {
+      "id": "wirid_jumat_1",
+      "order": 1,
+      "title": "Al-Fatihah, Al-Ikhlas, Al-Falaq & An-Nas Bakda Jumat",
+      "arabic": "قُلْ هُوَ اللّٰهُ أَحَدٌ ۝ قُلْ أَعُوْذُ بِرَبِّ الْفَلَقِ ۝ قُلْ أَعُوْذُ بِرَبِّ النَّاسِ",
+      "latin": "Qul huwallâhu aḫad (7x) — Qul a‘ûdzu birabbil-falaq (7x) — Qul a‘ûdzu birabbin-nâs (7x).",
+      "translation": "Membaca Surat Al-Fatihah, Al-Ikhlas, Al-Falaq, dan An-Nas masing-masing tujuh kali setelah salam shalat Jumat sebelum mengubah posisi duduk.",
+      "repeatCount": 7
+    },
+    {
+      "id": "wirid_jumat_2",
+      "order": 2,
+      "title": "Doa Kebaikan & Kecukupan Bakda Jumat (Yâ Ghaniyyu Yâ Hamîd)",
+      "arabic": "اَللّٰهُمَّ يَا غَنِيُّ يَا حَمِيْدُ يَا مُبْدِئُ يَا مُعِيْدُ يَا رَحِيْمُ يَا وَدُوْدُ أَغْنِنِيْ بِحَلَالِكَ عَنْ حَرَامِكَ وَبِطَاعَتِكَ عَنْ مَعْصِيَتِكَ وَبِفَضْلِكَ عَمَّنْ سِوَاكَ",
+      "latin": "Allâhumma yâ ghaniyyu yâ ḫamîdu yâ mubdi’u yâ mu‘îdu yâ raḫîmu yâ wadûdu aghninî biḫalâlika ‘an ḫarâmika wa biṭâ‘atika ‘an ma‘ṣiyatika wa bifaḍlika ‘amman siwâk.",
+      "translation": "Ya Allah Yang Maha Kaya, Maha Terpuji, Maha Pencipta, Maha Mengembalikan, Maha Penyayang lagi Maha Pengasih, cukupkanlah aku dengan rezeki halal-Mu dari yang haram, dengan ketaatan kepada-Mu dari kemaksiatan, dan dengan karunia-Mu dari bergantung kepada selain-Mu.",
+      "repeatCount": 3
+    }
+  ],
+  "67": [
+    {
+      "id": "haddad_1",
+      "order": 1,
+      "title": "Pembukaan Ratib al-Haddad (Al-Fatihah)",
+      "arabic": "اَلْفَاتِحَةَ إِلٰى حَضْرَةِ النَّبِيِّ مُحَمَّدٍ صَلَّى اللّٰهُ عَلَيْهِ وَآلِهِ وَسَلَّمَ — بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝ اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ...",
+      "latin": "Al-Fâtiḫah ilâ ḫaḍratin-nabiyyi Muḫammadin ṣallallâhu ‘alaihi wa âlihî wa sallam...",
+      "translation": "Membaca Surat Al-Fatihah yang dihadiahkan kepada baginda Nabi Muhammad shallallahu ‘alaihi wa sallam beserta keluarga dan para ulama salaf.",
+      "repeatCount": 1
+    },
+    {
+      "id": "haddad_2",
+      "order": 2,
+      "title": "Ayat Kursi (QS. Al-Baqarah: 255)",
+      "arabic": "اللّٰهُ لَا إِلٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّوْمُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَّلَا نَوْمٌ ۗ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ...",
+      "latin": "Allâhu lâ ilâha illâ huwal-ḫayyul-qayyûm, lâ ta’khudzuhû sinatuw wa lâ naum...",
+      "translation": "Allah, tidak ada tuhan selain Dia Yang Maha Hidup dan terus menerus mengurus makhluk-Nya; tidak mengantuk dan tidak tidur.",
+      "repeatCount": 1
+    },
+    {
+      "id": "haddad_3",
+      "order": 3,
+      "title": "Penutup Al-Baqarah (Âmanar-Rasûlu, Ayat 285–286)",
+      "arabic": "آمَنَ الرَّسُوْلُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُوْنَ ۚ كُلٌّ آمَنَ بِاللّٰهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِّنْ رُسُلِهِ ۚ وَقَالُوْا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيْرُ",
+      "latin": "Âmanar-rasûlu bimâ unzila ilaihi mir-rabbihî wal-mu’minûn, kullun âmana billâhi wa malâ’ikatihî wa kutubihî wa rusulih, lâ nufarriqu baina aḫadim mir-rusulih, wa qâlû sami‘nâ wa aṭa‘nâ ghufrânaka rabbanâ wa ilaikal-maṣîr.",
+      "translation": "Rasul telah beriman kepada Al-Qur'an yang diturunkan kepadanya dari Tuhannya, demikian pula orang-orang yang beriman. Mereka berkata: Kami dengar dan kami taat, ampunilah kami ya Tuhan kami, dan kepada-Mu tempat kembali.",
+      "repeatCount": 1
+    },
+    {
+      "id": "haddad_4",
+      "order": 4,
+      "title": "Dzikir Tauhid Ratib al-Haddad",
+      "arabic": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيْكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ يُحْيِيْ وَيُمِيْتُ وَهُوَ عَلٰى كُلِّ شَيْءٍ قَدِيْرٌ",
+      "latin": "Lâ ilâha illallâhu waḫdahû lâ syarîka lah, lahul-mulku wa lahul-ḫamdu yuḫyî wa yumîtu wa huwa ‘alâ kulli syai’in qadîr.",
+      "translation": "Tiada tuhan selain Allah Yang Maha Esa, tiada sekutu bagi-Nya. Milik-Nya segala kerajaan dan pujian, Dialah yang menghidupkan dan mematikan, dan Dia Maha Kuasa atas segala sesuatu.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_5",
+      "order": 5,
+      "title": "Tasbih Empat Kalimat Mulia (Al-Bâqiyâtush-Shâlihât)",
+      "arabic": "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَلَا إِلٰهَ إِلَّا اللّٰهُ وَاللّٰهُ أَكْبَرُ",
+      "latin": "Subḫânallâhi wal-ḫamdulillâhi wa lâ ilâha illallâhu wallâhu akbar.",
+      "translation": "Maha Suci Allah, segala puji bagi Allah, tiada tuhan selain Allah, dan Allah Maha Besar.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_6",
+      "order": 6,
+      "title": "Tasbih Pujian Agung",
+      "arabic": "سُبْحَانَ اللّٰهِ وَبِحَمْدِهِ، سُبْحَانَ اللّٰهِ الْعَظِيْمِ",
+      "latin": "Subḫânallâhi wa biḫamdihî, subḫânallâhil-‘aẓîm.",
+      "translation": "Maha Suci Allah dengan memuji-Nya, Maha Suci Allah Yang Maha Agung.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_7",
+      "order": 7,
+      "title": "Permohonan Ampun & Taubat",
+      "arabic": "رَبَّنَا اغْفِرْ لَنَا وَتُبْ عَلَيْنَا إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيْمُ",
+      "latin": "Rabbanaghfir lanâ wa tub ‘alainâ innaka antat-tawwâbur-raḫîm.",
+      "translation": "Ya Tuhan kami, ampunilah kami dan terimalah taubat kami, sungguh Engkau Maha Penerima taubat lagi Maha Penyayang.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_8",
+      "order": 8,
+      "title": "Shalawat Ratib al-Haddad",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ، اَللّٰهُمَّ صَلِّ عَلَيْهِ وَسَلِّمْ",
+      "latin": "Allâhumma ṣalli ‘alâ Muḫammad, Allâhumma ṣalli ‘alaihi wa sallim.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad; ya Allah, limpahkan shalawat dan salam atas beliau.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_9",
+      "order": 9,
+      "title": "Doa Perlindungan dari Keburukan Makhluk",
+      "arabic": "أَعُوْذُ بِكَلِمَاتِ اللّٰهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "latin": "A‘ûdzu bikalimâtillâhit-tâmmâti min syarri mâ khalaq.",
+      "translation": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan segala makhluk yang Dia ciptakan.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_10",
+      "order": 10,
+      "title": "Dzikir Penjagaan Langit & Bumi",
+      "arabic": "بِسْمِ اللّٰهِ الَّذِيْ لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيْعُ الْعَلِيْمُ",
+      "latin": "Bismillâhil-ladzî lâ yaḍurru ma‘asmihî syai’un fil-arḍi wa lâ fis-samâ’i wa huwas-samî‘ul-‘alîm.",
+      "translation": "Dengan nama Allah yang bersama nama-Nya tiada suatu pun di bumi dan langit dapat membahayakan.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_11",
+      "order": 11,
+      "title": "Ikrar Keridhaan (Raḍînâ Billâhi Rabbâ)",
+      "arabic": "رَضِيْنَا بِاللّٰهِ رَبًّا، وَبِالْإِسْلَامِ دِيْنًا، وَبِمُحَمَّدٍ نَبِيًّا",
+      "latin": "Raḍînâ billâhi rabban, wa bil-islâmi dînan, wa bi-Muḫammadin nabiyyâ.",
+      "translation": "Kami ridha Allah sebagai Tuhan kami, Islam sebagai agama kami, dan Nabi Muhammad sebagai nabi kami.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_12",
+      "order": 12,
+      "title": "Syukur Kebaikan & Keburukan atas Kehendak Allah",
+      "arabic": "بِسْمِ اللّٰهِ وَالْحَمْدُ لِلّٰهِ وَالْخَيْرُ وَالشَّرُّ بِمَشِيْئَةِ اللّٰهِ",
+      "latin": "Bismillâhi wal-ḫamdulillâhi wal-khairu wasy-syarru bimasyî’atillâh.",
+      "translation": "Dengan nama Allah dan segala puji bagi Allah; segala kebaikan dan keburukan terjadi atas kehendak Allah.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_13",
+      "order": 13,
+      "title": "Ikrar Iman & Taubat",
+      "arabic": "آمَنَّا بِاللّٰهِ وَالْيَوْمِ الْآخِرِ، تُبْنَا إِلَى اللّٰهِ بَاطِنًا وَظَاهِرًا",
+      "latin": "Âmannâ billâhi wal-yaumil-âkhir, tubnâ ilallâhi bâṭinan wa ẓâhirâ.",
+      "translation": "Kami beriman kepada Allah dan hari akhir; kami bertaubat kepada Allah secara lahir maupun batin.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_14",
+      "order": 14,
+      "title": "Permohonan Ampun dan Penghapusan Dosa",
+      "arabic": "يَا رَبَّنَا وَاعْفُ عَنَّا وَامْحُ الَّذِيْ كَانَ مِنَّا",
+      "latin": "Yâ rabbanâ wa‘fu ‘annâ wamḫul-ladzî kâna minnâ.",
+      "translation": "Wahai Tuhan kami, maafkanlah kami dan hapuskanlah kesalahan yang telah kami perbuat.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_15",
+      "order": 15,
+      "title": "Tawasul Wafat dalam Islam",
+      "arabic": "يَا ذَا الْجَلَالِ وَالْإِكْرَامِ أَمِتْنَا عَلٰى دِيْنِ الْإِسْلَامِ",
+      "latin": "Yâ dzal-jalâli wal-ikrâm amitnâ ‘alâ dînil-islâm.",
+      "translation": "Wahai Pemilik Keagungan dan Kemuliaan, wafatkanlah kami di atas agama Islam.",
+      "repeatCount": 7
+    },
+    {
+      "id": "haddad_16",
+      "order": 16,
+      "title": "Penolak Kejahatan Orang Zalim",
+      "arabic": "يَا قَوِيُّ يَا مَتِيْنُ اِكْفِ شَرَّ الظَّالِمِيْنَ",
+      "latin": "Yâ qawiyyu yâ matînu ikfi syarraẓ-ẓâlimîn.",
+      "translation": "Wahai Yang Maha Kuat lagi Maha Kokoh, hindarkanlah kami dari kejahatan orang-orang yang zalim.",
+      "repeatCount": 3
+    },
+    {
+      "id": "haddad_17",
+      "order": 17,
+      "title": "Istighfar & Munajat Husnul Khatimah",
+      "arabic": "يَا اللّٰهُ بِهَا يَا اللّٰهُ بِهَا يَا اللّٰهُ بِحُسْنِ الْخَاتِمَةِ — أَسْتَغْفِرُ اللّٰهَ رَبَّ الْبَرَايَا، أَسْتَغْفِرُ اللّٰهَ مِنَ الْخَطَايَا",
+      "latin": "Yâ Allâhu bihâ yâ Allâhu bihâ yâ Allâhu biḫusnil-khâtimah (3x) — Astaghfirullâha rabbal-barâyâ, astaghfirullâha minal-khaṭâyâ (4x).",
+      "translation": "Ya Allah, dengan kalimat itu anugerahkanlah kami akhir hayat yang baik (husnul khatimah). Aku memohon ampun kepada Allah Tuhan seluruh makhluk dari segala kesalahan.",
+      "repeatCount": 4
+    },
+    {
+      "id": "haddad_18",
+      "order": 18,
+      "title": "Tahlil & Doa Penutup Ratib al-Haddad",
+      "arabic": "لَا إِلٰهَ إِلَّا اللّٰهُ (٥٠) — مُحَمَّدٌ رَسُوْلُ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ، اَللّٰهُمَّ إِنَّا نَسْأَلُكَ رِضَاكَ وَالْجَنَّةَ وَنَعُوْذُ بِكَ مِنْ سَخَطِكَ وَالنَّارِ",
+      "latin": "Lâ ilâha illallâh (50x) — Muḫammadur-rasûlullâhi ṣallallâhu ‘alaihi wa sallam. Allâhumma innâ nas’aluka riḍâka wal-jannata wa na‘ûdzu bika min sakhaṭika wan-nâr.",
+      "translation": "Tiada tuhan selain Allah; Nabi Muhammad adalah utusan Allah. Ya Allah, kami memohon keridhaan-Mu dan surga, serta berlindung kepada-Mu dari murka-Mu dan api neraka.",
+      "repeatCount": 50
+    }
+  ],
+  "66": [
+    {
+      "id": "athas_1",
+      "order": 1,
+      "title": "Pembukaan Al-Fatihah untuk Habib Umar al-Athas",
+      "arabic": "اَلْفَاتِحَةَ إِلٰى حَضْرَةِ النَّبِيِّ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ وَإِلٰى رُوْحِ سَيِّدِنَا الْحَبِيْبِ عُمَرَ بْنِ عَبْدِ الرَّحْمٰنِ الْعَطَّاسِ...",
+      "latin": "Al-Fâtiḫah ilâ ḫaḍratin-nabiyyi ṣallallâhu ‘alaihi wa sallam wa ilâ rûḫi sayyidinâl-ḫabîb ‘Umar bin ‘Abdirraḫmân al-‘Aṭṭâs...",
+      "translation": "Membaca Surat Al-Fatihah yang dihadiahkan kepada Rasulullah ﷺ dan penyusun Ratib al-Athas, Habib Umar bin Abdurrahman al-Athas.",
+      "repeatCount": 1
+    },
+    {
+      "id": "athas_2",
+      "order": 2,
+      "title": "Ta'awwudz Pembuka Ratib al-Athas",
+      "arabic": "أَعُوْذُ بِاللّٰهِ السَّمِيْعِ الْعَلِيْمِ مِنَ الشَّيْطَانِ الرَّجِيْمِ",
+      "latin": "A‘ûdzu billâhis-samî‘il-‘alîmi minasy-syaiṭânir-rajîm.",
+      "translation": "Aku berlindung kepada Allah Yang Maha Mendengar lagi Maha Mengetahui dari godaan setan yang terkutuk.",
+      "repeatCount": 3
+    },
+    {
+      "id": "athas_3",
+      "order": 3,
+      "title": "QS. Al-Hasyr Ayat 21–24",
+      "arabic": "لَوْ أَنْزَلْنَا هٰذَا الْقُرْآنَ عَلٰى جَبَلٍ لَّرَأَيْتَهُ خَاشِعًا مُّتَصَدِّعًا مِّنْ خَشْيَةِ اللّٰهِ ۚ هُوَ اللّٰهُ الَّذِيْ لَا إِلٰهَ إِلَّا هُوَ ۖ عَالِمُ الْغَيْبِ وَالشَّهَادَةِ ۖ هُوَ الرَّحْمٰنُ الرَّحِيْمُ",
+      "latin": "Lau anzalnâ hâdzal-qur’âna ‘alâ jabalil lara’aitahû khâsyi‘am mutaṣaddi‘am min khasyyatillâh... Huwallâhul-ladzî lâ ilâha illâ huwa ‘âlimul-ghaibi wasy-syahâdati huwar-raḫmânur-raḫîm.",
+      "translation": "Sekiranya Kami turunkan Al-Qur'an ini kepada sebuah gunung, pasti kamu akan melihatnya tunduk terpecah belah karena takut kepada Allah. Dialah Allah yang tiada tuhan selain Dia, Yang Maha Mengetahui yang gaib dan yang nyata.",
+      "repeatCount": 1
+    },
+    {
+      "id": "athas_4",
+      "order": 4,
+      "title": "Dzikir Penjagaan Diri & Keluarga",
+      "arabic": "أَعُوْذُ بِكَلِمَاتِ اللّٰهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "latin": "A‘ûdzu bikalimâtillâhit-tâmmâti min syarri mâ khalaq.",
+      "translation": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan segala makhluk.",
+      "repeatCount": 3
+    },
+    {
+      "id": "athas_5",
+      "order": 5,
+      "title": "Bismillâhil-ladzî Lâ Yaḍurru",
+      "arabic": "بِسْمِ اللّٰهِ الَّذِيْ لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيْعُ الْعَلِيْمُ",
+      "latin": "Bismillâhil-ladzî lâ yaḍurru ma‘asmihî syai’un fil-arḍi wa lâ fis-samâ’i wa huwas-samî‘ul-‘alîm.",
+      "translation": "Dengan nama Allah yang bersama nama-Nya tiada suatu pun di bumi dan langit dapat membahayakan.",
+      "repeatCount": 3
+    },
+    {
+      "id": "athas_6",
+      "order": 6,
+      "title": "Yâ Laṭîfan Bikhalqihî",
+      "arabic": "يَا لَطِيْفًا بِخَلْقِهِ، يَا عَلِيْمًا بِخَلْقِهِ، يَا خَبِيْرًا بِخَلْقِهِ، اُلْطُفْ بِنَا يَا لَطِيْفُ يَا عَلِيْمُ يَا خَبِيْرُ",
+      "latin": "Yâ laṭîfan bikhalqihî, yâ ‘alîman bikhalqihî, yâ khabîran bikhalqihî, ulṭuf binâ yâ laṭîfu yâ ‘alîmu yâ khabîr.",
+      "translation": "Wahai Yang Maha Lembut kepada makhluk-Nya, Maha Mengetahui makhluk-Nya, dan Maha Mengenal keadaan makhluk-Nya; kasihilah kami dengan kelembutan-Mu.",
+      "repeatCount": 3
+    },
+    {
+      "id": "athas_7",
+      "order": 7,
+      "title": "Hasbunallâhu wa Ni‘mal Wakîl",
+      "arabic": "حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَكِيْلُ",
+      "latin": "Ḫasbunallâhu wa ni‘mal-wakîl.",
+      "translation": "Cukuplah Allah menjadi penolong kami dan Dialah sebaik-baik pelindung.",
+      "repeatCount": 7
+    },
+    {
+      "id": "athas_8",
+      "order": 8,
+      "title": "Shalawat Ratib al-Athas",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ، اَللّٰهُمَّ صَلِّ عَلَيْهِ وَسَلِّمْ",
+      "latin": "Allâhumma ṣalli ‘alâ Muḫammad, Allâhumma ṣalli ‘alaihi wa sallim.",
+      "translation": "Ya Allah, curahkanlah shalawat dan salam atas Nabi Muhammad.",
+      "repeatCount": 10
+    },
+    {
+      "id": "athas_9",
+      "order": 9,
+      "title": "Munajat Yâ Allâh (10x)",
+      "arabic": "يَا اللّٰهُ بِهَا يَا اللّٰهُ بِهَا يَا اللّٰهُ بِحُسْنِ الْخَاتِمَةِ",
+      "latin": "Yâ Allâhu bihâ yâ Allâhu bihâ yâ Allâhu biḫusnil-khâtimah.",
+      "translation": "Ya Allah, dengan rahmat-Mu anugerahkanlah akhir kehidupan yang baik (husnul khatimah).",
+      "repeatCount": 10
+    },
+    {
+      "id": "athas_10",
+      "order": 10,
+      "title": "Istighfar & Tahlil Ratib al-Athas",
+      "arabic": "أَسْتَغْفِرُ اللّٰهَ الْعَظِيْمَ وَأَتُوْبُ إِلَيْهِ (١١) — لَا إِلٰهَ إِلَّا اللّٰهُ (٤٠)",
+      "latin": "Astaghfirullâhal-‘aẓîm wa atûbu ilaih (11x) — Lâ ilâha illallâh (40x).",
+      "translation": "Aku memohon ampun kepada Allah Yang Maha Agung dan bertaubat kepada-Nya; tiada tuhan selain Allah.",
+      "repeatCount": 40
+    },
+    {
+      "id": "athas_11",
+      "order": 11,
+      "title": "Doa Penutup Ratib al-Athas",
+      "arabic": "اَللّٰهُمَّ إِنَّا نَسْأَلُكَ رِضَاكَ وَالْجَنَّةَ وَنَعُوْذُ بِكَ مِنْ سَخَطِكَ وَالنَّارِ، اَللّٰهُمَّ اغْفِرْ لَنَا وَلِوَالِدِيْنَا وَلِجَمِيْعِ الْمُسْلِمِيْنَ وَالْمُسْلِمَاتِ",
+      "latin": "Allâhumma innâ nas’aluka riḍâka wal-jannata wa na‘ûdzu bika min sakhaṭika wan-nâr. Allâhummaghfir lanâ wa liwâlidînâ wa lijamî‘il-muslimîna wal-muslimât.",
+      "translation": "Ya Allah, kami memohon keridhaan-Mu dan surga, serta berlindung dari murka-Mu dan neraka. Ampunilah kami, orang tua kami, dan seluruh kaum muslimin.",
+      "repeatCount": 1
+    }
+  ],
+  "356": [
+    {
+      "id": "kholil_1",
+      "order": 1,
+      "title": "Pembukaan Fatihah & Shalawat Syaikhona Kholil Bangkalan",
+      "arabic": "اَلْفَاتِحَةَ إِلٰى رُوْحِ سَيِّدِنَا الشَّيْخِ مُحَمَّدٍ خَلِيْلٍ الْبَنْكَلَانِيِّ — اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تَرْضٰى بِهَا عَنَّا",
+      "latin": "Al-Fâtiḫah ilâ rûḫi sayyidinâsy-Syaikh Muḫammad Khalîl al-Bankalânî — Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan tarḍâ bihâ ‘annâ.",
+      "translation": "Hadiah Al-Fatihah untuk Syaikhona Kholil Bangkalan dan shalawat memohon keridhaan Allah.",
+      "repeatCount": 3
+    },
+    {
+      "id": "kholil_2",
+      "order": 2,
+      "title": "Wirid Penjaga Ilmu & Karomah (Yâ ‘Alîmu Yâ Fattâh)",
+      "arabic": "يَا فَتَّاحُ يَا عَلِيْمُ اِفْتَحْ قُلُوْبَنَا فُتُوْحَ الْعَارِفِيْنَ، حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَكِيْلُ",
+      "latin": "Yâ fattâḫu yâ ‘alîmu iftaḫ qulûbanâ futûḫal-‘ârifîn, ḫasbunallâhu wa ni‘mal-wakîl.",
+      "translation": "Wahai Yang Maha Pembuka lagi Maha Mengetahui, bukakanlah hati kami dengan keterbukaan para ahli makrifat; cukuplah Allah sebagai penolong kami.",
+      "repeatCount": 33
+    }
+  ],
+  "514": [
+    {
+      "id": "samman_1",
+      "order": 1,
+      "title": "Istighfar & Tawasul Syekh Muhammad Samman al-Madani",
+      "arabic": "أَسْتَغْفِرُ اللّٰهَ الْعَظِيْمَ (٣) — اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ عَبْدِكَ وَنَبِيِّكَ وَرَسُوْلِكَ النَّبِيِّ الْأُمِّيِّ",
+      "latin": "Astaghfirullâhal-‘aẓîm (3x) — Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ‘abdika wa nabiyyika wa rasûlikan-nabiyyil-ummiyy.",
+      "translation": "Aku memohon ampun kepada Allah Yang Maha Agung, dan ya Allah curahkan shalawat atas hamba dan rasul-Mu Nabi Muhammad.",
+      "repeatCount": 3
+    },
+    {
+      "id": "samman_2",
+      "order": 2,
+      "title": "Dzikir Ratib Samman (Yâ Hayyu Yâ Qayyûm & Lâ Ilâha Illallâh)",
+      "arabic": "يَا حَيُّ يَا قَيُّوْمُ لَا إِلٰهَ إِلَّا أَنْتَ — لَا إِلٰهَ إِلَّا اللّٰهُ الْمَلِكُ الْحَقُّ الْمُبِيْنُ",
+      "latin": "Yâ ḫayyu yâ qayyûmu lâ ilâha illâ anta — Lâ ilâha illallâhul-malikul-ḫaqqul-mubîn.",
+      "translation": "Wahai Yang Maha Hidup dan Maha Berdiri Sendiri, tiada tuhan selain Engkau; tiada tuhan selain Allah Raja Yang Maha Benar lagi Maha Nyata.",
+      "repeatCount": 33
+    }
+  ],
+  "68": [
+    {
+      "id": "aydrus_1",
+      "order": 1,
+      "title": "Pembukaan Ratib al-Aydrus (Syamsis Syumus)",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ، اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ، اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰى سَيِّدِنَا مُحَمَّدٍ شَمْسِ الشُّمُوْسِ",
+      "latin": "Bismillâhir-raḫmânir-raḫîm. Al-ḫamdulillâhi rabbil-‘âlamîn. Allâhumma ṣalli wa sallim ‘alâ sayyidinâ Muḫammadin syamsisy-syumûs.",
+      "translation": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang, limpahkanlah shalawat dan salam kepada baginda Nabi Muhammad matahari segala cahaya.",
+      "repeatCount": 3
+    },
+    {
+      "id": "aydrus_2",
+      "order": 2,
+      "title": "Dzikir Penjagaan & Cahaya Ratib al-Aydrus",
+      "arabic": "يَا نُوْرَ النُّوْرِ يَا مُدَبِّرَ الْأُمُوْرِ، بِسْمِ اللّٰهِ مَا شَاءَ اللّٰهُ لَا يَسُوْقُ الْخَيْرَ إِلَّا اللّٰهُ",
+      "latin": "Yâ nûran-nûri yâ mudabbiral-umûr, bismillâhi mâ syâ’allâhu lâ yasûqul-khaira illallâh.",
+      "translation": "Wahai Cahaya di atas cahaya dan Pengatur segala urusan; dengan nama Allah, tiada yang mendatangkan kebaikan melainkan Allah.",
+      "repeatCount": 7
+    }
+  ],
+  "376": [
+    {
+      "id": "kubra_1",
+      "order": 1,
+      "title": "Wirid & Tahlil Ratib al-Kubra (Habib Thaha bin Yahya)",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ، لَا إِلٰهَ إِلَّا اللّٰهُ الْعَظِيْمُ الْحَلِيْمُ، لَا إِلٰهَ إِلَّا اللّٰهُ رَبُّ الْعَرْشِ الْعَظِيْمِ",
+      "latin": "Bismillâhir-raḫmânir-raḫîm. Lâ ilâha illallâhul-‘aẓîmul-ḫalîm, lâ ilâha illallâhu rabbul-‘arsyil-‘aẓîm.",
+      "translation": "Tiada tuhan selain Allah Yang Maha Agung lagi Maha Penyantun; tiada tuhan selain Allah Tuhan Pemilik ‘Arsy yang agung.",
+      "repeatCount": 3
+    },
+    {
+      "id": "kubra_2",
+      "order": 2,
+      "title": "Munajat Keselamatan Umat Ratib al-Kubra",
+      "arabic": "يَا رَحْمٰنُ يَا رَحِيْمُ اِرْحَمْ أُمَّةَ مُحَمَّدٍ، يَا لَطِيْفُ يَا كَرِيْمُ فَرِّجْ هُمُوْمَ الْمُسْلِمِيْنَ",
+      "latin": "Yâ raḫmânu yâ raḫîmu irḫam ummata Muḫammad, yâ laṭîfu yâ karîmu farrij humûmal-muslimîn.",
+      "translation": "Wahai Yang Maha Pengasih lagi Penyayang, rahmatilah umat Nabi Muhammad dan lapangkanlah kesulitan kaum muslimin.",
+      "repeatCount": 7
+    }
+  ],
+  "59": [
+    {
+      "id": "istighotsah_romli_1",
+      "order": 1,
+      "title": "Membaca Surat Al-Fatihah",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ ۝ اَلْحَمْدُ لِلّٰهِ رَبِّ الْعَالَمِيْنَ...",
+      "latin": "Bismillâhir-raḫmânir-raḫîm. Al-ḫamdulillâhi rabbil-‘âlamîn...",
+      "translation": "Membuka Istighotsah dengan membaca Surat Al-Fatihah penuh kekhusyukan.",
+      "repeatCount": 1
+    },
+    {
+      "id": "istighotsah_romli_2",
+      "order": 2,
+      "title": "Istighfar Pembuka",
+      "arabic": "أَسْتَغْفِرُ اللّٰهَ الْعَظِيْمَ",
+      "latin": "Astaghfirullâhal-‘aẓîm.",
+      "translation": "Aku memohon ampun kepada Allah Yang Maha Agung.",
+      "repeatCount": 3
+    },
+    {
+      "id": "istighotsah_romli_3",
+      "order": 3,
+      "title": "Kalimat Hauqalah",
+      "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيْمِ",
+      "latin": "Lâ ḫaula wa lâ quwwata illâ billâhil-‘aliyyil-‘aẓîm.",
+      "translation": "Tiada daya untuk menjauhi maksiat dan tiada kekuatan untuk beribadah melainkan dengan pertolongan Allah Yang Maha Tinggi lagi Maha Agung.",
+      "repeatCount": 3
+    },
+    {
+      "id": "istighotsah_romli_4",
+      "order": 4,
+      "title": "Shalawat Nabi (3x)",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى آلِ سَيِّدِنَا مُحَمَّدٍ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin wa ‘alâ âli sayyidinâ Muḫammad.",
+      "translation": "Ya Allah, limpahkanlah rahmat ta‘dzim kepada junjungan kami Nabi Muhammad dan keluarga beliau.",
+      "repeatCount": 3
+    },
+    {
+      "id": "istighotsah_romli_5",
+      "order": 5,
+      "title": "Nida’ Asmaul Husna: Yâ Allâh Yâ Qadîm",
+      "arabic": "يَا اَللّٰهُ يَا قَدِيْمُ",
+      "latin": "Yâ Allâhu yâ qadîm.",
+      "translation": "Wahai Allah, wahai Dzat Yang Maha Terdahulu (tanpa permulaan).",
+      "repeatCount": 33
+    },
+    {
+      "id": "istighotsah_romli_6",
+      "order": 6,
+      "title": "Nida’: Yâ Samî‘u Yâ Baṣîr",
+      "arabic": "يَا سَمِيْعُ يَا بَصِيْرُ",
+      "latin": "Yâ samî‘u yâ baṣîr.",
+      "translation": "Wahai Dzat Yang Maha Mendengar lagi Maha Melihat.",
+      "repeatCount": 33
+    },
+    {
+      "id": "istighotsah_romli_7",
+      "order": 7,
+      "title": "Nida’: Yâ Mubdi’u Yâ Khâliq",
+      "arabic": "يَا مُبْدِئُ يَا خَالِقُ",
+      "latin": "Yâ mubdi’u yâ khâliq.",
+      "translation": "Wahai Dzat Yang Maha Memulai penciptaan lagi Maha Pencipta.",
+      "repeatCount": 33
+    },
+    {
+      "id": "istighotsah_romli_8",
+      "order": 8,
+      "title": "Nida’: Yâ Hafîẓu Yâ Naṣîru Yâ Wakîlu Yâ Allâh",
+      "arabic": "يَا حَفِيْظُ يَا نَصِيْرُ يَا وَكِيْلُ يَا اَللّٰهُ",
+      "latin": "Yâ ḫafîẓu yâ naṣîru yâ wakîlu yâ Allâh.",
+      "translation": "Wahai Dzat Yang Maha Memelihara, Maha Penolong, Maha Mengurus segala perkara, wahai Allah.",
+      "repeatCount": 33
+    },
+    {
+      "id": "istighotsah_romli_9",
+      "order": 9,
+      "title": "Istighotsah Inti: Yâ Hayyu Yâ Qayyûm",
+      "arabic": "يَا حَيُّ يَا قَيُّوْمُ بِرَحْمَتِكَ أَسْتَغِيْثُ",
+      "latin": "Yâ ḫayyu yâ qayyûmu biraḫmatika astaghîts.",
+      "translation": "Wahai Dzat Yang Maha Hidup dan terus-menerus mengurus makhluk, dengan rahmat-Mu aku memohon pertolongan.",
+      "repeatCount": 33
+    },
+    {
+      "id": "istighotsah_romli_10",
+      "order": 10,
+      "title": "Nida’ Kelembutan: Yâ Laṭîf (41x)",
+      "arabic": "يَا لَطِيْفُ",
+      "latin": "Yâ laṭîf.",
+      "translation": "Wahai Dzat Yang Maha Lembut dan Maha Halus kasih sayang-Nya.",
+      "repeatCount": 41
+    },
+    {
+      "id": "istighotsah_romli_11",
+      "order": 11,
+      "title": "Istighfar Permohonan Ampun Agung",
+      "arabic": "أَسْتَغْفِرُ اللّٰهَ الْعَظِيْمَ إِنَّهُ كَانَ غَفَّارًا",
+      "latin": "Astaghfirullâhal-‘aẓîm innahû kâna ghaffârâ.",
+      "translation": "Aku memohon ampun kepada Allah Yang Maha Agung, sungguh Dia Maha Pengampun.",
+      "repeatCount": 33
+    },
+    {
+      "id": "istighotsah_romli_12",
+      "order": 12,
+      "title": "Shalawat Pengabul Hajat (Ṣallallâhu ‘alâ Muḫammad)",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ قَدْ ضَاقَتْ حِيْلَتِيْ أَدْرِكْنِيْ يَا رَسُوْلَ اللّٰهِ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin qad ḍâqat ḫîlatî adriknî yâ rasûlallâh.",
+      "translation": "Ya Allah, limpahkanlah rahmat atas junjungan kami Nabi Muhammad; sungguh telah sempit upayaku, maka tolonglah aku dengan syafaatmu wahai Rasulullah.",
+      "repeatCount": 3
+    },
+    {
+      "id": "istighotsah_romli_13",
+      "order": 13,
+      "title": "Nida’ Pencipta Langit & Bumi",
+      "arabic": "يَا بَدِيْعَ السَّمَاوَاتِ وَالْأَرْضِ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+      "latin": "Yâ badî‘as-samâwâti wal-arḍi yâ dzal-jalâli wal-ikrâm.",
+      "translation": "Wahai Pencipta langit dan bumi yang tiada bandingnya, wahai Pemilik Keagungan dan Kemuliaan.",
+      "repeatCount": 33
+    },
+    {
+      "id": "istighotsah_romli_14",
+      "order": 14,
+      "title": "Tasbih Nabi Yunus (Lâ Ilâha Illâ Anta)",
+      "arabic": "لَا إِلٰهَ إِلَّا أَنْتَ سُبْحَانَكَ إِنِّيْ كُنْتُ مِنَ الظَّالِمِيْنَ",
+      "latin": "Lâ ilâha illâ anta subḫânaka innî kuntu minaẓ-ẓâlimîn.",
+      "translation": "Tiada tuhan selain Engkau, Maha Suci Engkau, sungguh aku termasuk orang-orang yang menzalimi diri sendiri.",
+      "repeatCount": 40
+    },
+    {
+      "id": "istighotsah_romli_15",
+      "order": 15,
+      "title": "Tahlil & Doa Penutup Istighotsah",
+      "arabic": "لَا إِلٰهَ إِلَّا اللّٰهُ وَحْدَهُ لَا شَرِيْكَ لَهُ — اَللّٰهُمَّ فَرِّجْ هَمَّنَا وَاقْضِ حَوَائِجَنَا وَاحْفَظْ بِلَادَنَا إِنْدُوْنِيْسِيَا وَسَائِرَ بِلَادِ الْمُسْلِمِيْنَ",
+      "latin": "Lâ ilâha illallâhu waḫdahû lâ syarîka lah — Allâhumma farrij hammanâ waqḍi ḫawâ’ijanâ waḫfaẓ bilâdanâ Indûnîsiyâ wa sâ’ira bilâdil-muslimîn.",
+      "translation": "Ya Allah, lapangkanlah kesulitan kami, tunaikanlah segala hajat kami, dan lindungilah negeri kami Indonesia serta seluruh negeri kaum muslimin.",
+      "repeatCount": 33
+    }
+  ],
+  "513": [
+    {
+      "id": "hasyim_1",
+      "order": 1,
+      "title": "Tawasul & Al-Fatihah kepada Hadlratussyaikh KH. M. Hasyim Asy‘ari",
+      "arabic": "اَلْفَاتِحَةَ إِلٰى حَضْرَةِ النَّبِيِّ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ وَإِلٰى رُوْحِ الشَّيْخِ مُحَمَّدٍ هَاشِمْ أَشْعَرِيْ وَمَشَايِخِ نَهْضَةِ الْعُلَمَاءِ",
+      "latin": "Al-Fâtiḫah ilâ ḫaḍratin-nabiyyi ṣallallâhu ‘alaihi wa sallam wa ilâ rûḫisy-Syaikh Muḫammad Hâsyim Asy‘arî wa masyâyikhi Nahḍatil-‘Ulamâ’.",
+      "translation": "Hadiah Al-Fatihah untuk Rasulullah ﷺ serta Hadlratussyaikh KH. M. Hasyim Asy‘ari dan para pendiri Nahdlatul Ulama.",
+      "repeatCount": 1
+    },
+    {
+      "id": "hasyim_2",
+      "order": 2,
+      "title": "Istighfar & Dzikir Keperkasaan Umat",
+      "arabic": "أَسْتَغْفِرُ اللّٰهَ الْعَظِيْمَ (٣) — يَا عَزِيْزُ يَا جَبَّارُ يَا مُتَكَبِّرُ يَا قَهَّارُ، اُنْصُرْ أَهْلَ السُّنَّةِ وَالْجَمَاعَةِ",
+      "latin": "Astaghfirullâhal-‘aẓîm (3x) — Yâ ‘azîzu yâ jabbâru yâ mutakabbiru yâ qahhâr, unṣur ahlas-sunnati wal-jamâ‘ah.",
+      "translation": "Wahai Yang Maha Perkasa, Maha Kuasa, Maha Agung, lagi Maha Penakluk; tolonglah umat Ahlussunnah wal Jamaah.",
+      "repeatCount": 33
+    },
+    {
+      "id": "hasyim_3",
+      "order": 3,
+      "title": "Shalawat Nahdliyah & Doa Keutuhan Bangsa",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تُرَغِّبُ وَتُنَشِّطُ وَتُحَمِّسُ بِهَا الْجِهَادَ لِإِحْيَاءِ وَإِعْلَاءِ دِيْنِ الْإِسْلَامِ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan turaghghibu wa tunasyyiṭu wa tuḫammisu bihal-jihâda li-iḫyâ’i wa i‘lâ’i dînil-islâm.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad yang menumbuhkan semangat dan keteguhan dalam menghidupkan serta meninggikan syiar agama Islam.",
+      "repeatCount": 3
+    }
+  ],
+  "54": [
+    {
+      "id": "ghafilin_1",
+      "order": 1,
+      "title": "Pembukaan Dzikrul Ghafilin (KH. Ahmad Siddiq Jember)",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ، أَسْتَغْفِرُ اللّٰهَ الْعَظِيْمَ الَّذِيْ لَا إِلٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّوْمُ وَأَتُوْبُ إِلَيْهِ",
+      "latin": "Astaghfirullâhal-‘aẓîmal-ladzî lâ ilâha illâ huwal-ḫayyul-qayyûmu wa atûbu ilaih.",
+      "translation": "Pembuka Dzikrul Ghafilin susunan KH. Ahmad Siddiq Jember dan para masyaikh: memohon ampun kepada Allah Yang Maha Agung.",
+      "repeatCount": 100
+    },
+    {
+      "id": "ghafilin_2",
+      "order": 2,
+      "title": "Shalawat & Tahlil Dzikrul Ghafilin",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى آلِهِ وَصَحْبِهِ وَسَلَّمْ — لَا إِلٰهَ إِلَّا اللّٰهُ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin wa ‘alâ âlihî wa ṣaḫbihî wa sallam (100x) — Lâ ilâha illallâh (100x).",
+      "translation": "Membaca shalawat kepada Nabi Muhammad dan dzikir tahlil seratus kali untuk menghidupkan hati orang-orang yang lalai agar senantiasa ingat kepada Allah.",
+      "repeatCount": 100
+    }
+  ],
+  "512": [
+    {
+      "id": "bisri_1",
+      "order": 1,
+      "title": "Mujahadah KH. Bisri Syansuri — Istighfar & Tawasul",
+      "arabic": "أَسْتَغْفِرُ اللّٰهَ الْعَظِيْمَ لِيْ وَلِوَالِدَيَّ وَلِأَصْحَابِ الْحُقُوْقِ الْوَاجِبَةِ عَلَيَّ وَلِجَمِيْعِ الْمُسْلِمِيْنَ",
+      "latin": "Astaghfirullâhal-‘aẓîma lî wa liwâlidayya wa li’aṣḫâbil-ḫuqûqil-wâjibati ‘alayya wa lijamî‘il-muslimîn.",
+      "translation": "Aku memohon ampun kepada Allah Yang Maha Agung untuk diriku, kedua orang tuaku, orang-orang yang memiliki hak atasku, serta seluruh kaum muslimin.",
+      "repeatCount": 3
+    },
+    {
+      "id": "bisri_2",
+      "order": 2,
+      "title": "Munajat Keteguhan Hati & Keluasan Ilmu",
+      "arabic": "يَا فَتَّاحُ يَا رَزَّاقُ يَا وَهَّابُ يَا عَلِيْمُ، اَللّٰهُمَّ ارْزُقْنَا فَهْمَ النَّبِيِّيْنَ وَحِفْظَ الْمُرْسَلِيْنَ",
+      "latin": "Yâ fattâḫu yâ razzâqu yâ wahhâbu yâ ‘alîm, Allâhummarzuqnâ fahman-nabiyyîna wa ḫifẓal-mursalîn.",
+      "translation": "Wahai Dzat Yang Maha Pembuka, Maha Pemberi Rezeki, Maha Pemberi Karunia lagi Maha Mengetahui; anugerahkanlah kepada kami pemahaman para nabi dan hafalan para rasul.",
+      "repeatCount": 33
+    }
+  ],
+  "60": [
+    {
+      "id": "sayyidul_istighfar_1",
+      "order": 1,
+      "title": "Sayyidul Istighfar (Penghulu Istighfar)",
+      "arabic": "اَللّٰهُمَّ أَنْتَ رَبِّيْ لَا إِلٰهَ إِلَّا أَنْتَ خَلَقْتَنِيْ وَأَنَا عَبْدُكَ وَأَنَا عَلٰى عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ أَعُوْذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ أَبُوْءُ لَكَ بِنِعْمَتِكَ عَلَيَّ وَأَبُوْءُ بِذَنْبِيْ فَاغْفِرْ لِيْ فَإِنَّهُ لَا يَغْفِرُ الذُّنُوْبَ إِلَّا أَنْتَ",
+      "latin": "Allâhumma anta rabbî lâ ilâha illâ anta khalaqtanî wa ana ‘abduka wa ana ‘alâ ‘ahdika wa wa‘dika mastaṭa‘tu, a‘ûdzu bika min syarri mâ ṣana‘tu, abû’u laka bini‘matika ‘alayya wa abû’u bidzanbî faghfirlî fa’innahû lâ yaghfirudz-dzunûba illâ anta.",
+      "translation": "Ya Allah, Engkaulah Tuhanku, tiada tuhan selain Engkau. Engkau menciptakanku dan aku adalah hamba-Mu. Aku berada dalam janji-Mu sekuat kemampuanku. Aku berlindung dari keburukan perbuatanku, aku mengakui nikmat-Mu dan mengakui dosaku, maka ampunilah aku.",
+      "repeatCount": 3
+    }
+  ],
+  "156": [
+    {
+      "id": "itiraf_1",
+      "order": 1,
+      "title": "Syair I'tiraf (Abu Nawas)",
+      "arabic": "إِلٰهِيْ لَسْتُ لِلْفِرْدَوْسِ أَهْلًا ۝ وَلَا أَقْوٰى عَلٰى نَارِ الْجَحِيْمِ ۝ فَهَبْ لِيْ تَوْبَةً وَاغْفِرْ ذُنُوْبِيْ ۝ فَإِنَّكَ غَافِرُ الذَّنْبِ الْعَظِيْمِ",
+      "latin": "Ilâhî lastu lil-firdausi ahlâ, wa lâ aqwâ ‘alâ nâril-jaḫîm. Fahab lî taubatan waghfir dzunûbî, fa’innaka ghâfirudz-dzanbil-‘aẓîm.",
+      "translation": "Wahai Tuhanku, aku bukanlah ahli surga Firdaus, namun aku tak kuat menahan panasnya api neraka Jahim. Maka berilah aku taubat dan ampunilah dosaku, karena Engkaulah Pengampun dosa-dosa besar.",
+      "repeatCount": 3
+    }
+  ],
+  "515": [
+    {
+      "id": "yasin_fadlilah_1",
+      "order": 1,
+      "title": "Pembukaan & Doa Setelah Ayat Salamun Qaulan (Yasin: 58)",
+      "arabic": "سَلَامٌ قَوْلًا مِّنْ رَبٍّ رَّحِيْمٍ — اَللّٰهُمَّ سَلِّمْنَا وَالْمُسْلِمِيْنَ وَارْزُقْنَا رِزْقًا حَلَالًا طَيِّبًا مُبَارَكًا",
+      "latin": "Salâmun qaulam mir-rabbir-raḫîm (16x) — Allâhumma sallimnâ wal-muslimîna warzuqnâ rizqan ḫalâlan ṭayyiban mubârakâ.",
+      "translation": "Salam sejahtera sebagai ucapan dari Tuhan Yang Maha Penyayang. Ya Allah, selamatkanlah kami dan kaum muslimin serta karuniakan rezeki yang halal lagi berkah.",
+      "repeatCount": 16
+    }
+  ],
+  "344": [
+    {
+      "id": "sh_adhimiyah",
+      "order": 1,
+      "title": "Shalawat Adhimiyah (Sayyid Ahmad bin Idris)",
+      "arabic": "اَللّٰهُمَّ إِنِّيْ أَسْأَلُكَ بِنُوْرِ وَجْهِ اللّٰهِ الْعَظِيْمِ الَّذِيْ مَلَأَ أَرْكَانَ عَرْشِ اللّٰهِ الْعَظِيْمِ أَنْ تُصَلِّيَ عَلٰى مَوْلَانَا مُحَمَّدٍ ذِي الْقَدْرِ الْعَظِيْمِ",
+      "latin": "Allâhumma innî as’aluka binûri wajhillâhil-‘aẓîmil-ladzî mala’a arkâna ‘arsyillâhil-‘aẓîm an tuṣalliya ‘alâ maulânâ Muḫammadin dzil-qadril-‘aẓîm.",
+      "translation": "Ya Allah, aku memohon kepada-Mu dengan cahaya wajah-Mu yang agung agar Engkau limpahkan shalawat kepada junjungan kami Nabi Muhammad yang memiliki kedudukan mulia.",
+      "repeatCount": 3
+    }
+  ],
+  "158": [
+    {
+      "id": "sh_asnawiyah",
+      "order": 1,
+      "title": "Shalawat Asnawiyah (KHR. Asnawi Kudus)",
+      "arabic": "يَا رَبِّ صَلِّ عَلَى الرَّسُوْلِ مُحَمَّدٍ سِرِّ الْعُلَا، وَالْأَنْبِيَاءِ وَالْمُرْسَلِيْنَ الْغُرِّ خَتْمًا أَوَّلَا، يَا رَبِّ نَوِّرْ قَلْبَنَا بِنُوْرِ قُرْآنٍ جَلَا",
+      "latin": "Yâ rabbi ṣalli ‘alar-rasûli Muḫammadin sirril-‘ulâ, wal-anbiyâ’i wal-mursalînal-ghurri khatman awwalâ, yâ rabbi nawwir qalbanâ binûri qur’ânin jalâ.",
+      "translation": "Ya Tuhan, limpahkanlah shalawat kepada Rasul Muhammad rahasia keluhuran, serta para nabi dan rasul; terangilah hati kami dengan cahaya Al-Qur'an yang jernih.",
+      "repeatCount": 3
+    }
+  ],
+  "159": [
+    {
+      "id": "sh_asyghil",
+      "order": 1,
+      "title": "Shalawat Asyghil",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَأَشْغِلِ الظَّالِمِيْنَ بِالظَّالِمِيْنَ، وَأَخْرِجْنَا مِنْ بَيْنِهِمْ سَالِمِيْنَ وَعَلٰى آلِهِ وَصَحْبِهِ أَجْمَعِيْنَ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin wa asyghiliẓ-ẓâlimîna biẓ-ẓâlimîn, wa akhrijnâ min bainihim sâlimîna wa ‘alâ âlihî wa ṣaḫbihî ajma‘în.",
+      "translation": "Ya Allah, limpahkanlah shalawat atas junjungan kami Nabi Muhammad, sibukkanlah orang-orang zalim dengan sesama orang zalim, dan keluarkanlah kami dari tengah mereka dalam keadaan selamat.",
+      "repeatCount": 3
+    }
+  ],
+  "160": [
+    {
+      "id": "sh_badar",
+      "order": 1,
+      "title": "Shalawat Badar (KH. Ali Manshur)",
+      "arabic": "صَلَاةُ اللّٰهِ سَلَامُ اللّٰهِ عَلٰى طٰهَ رَسُوْلِ اللّٰهِ، صَلَاةُ اللّٰهِ سَلَامُ اللّٰهِ عَلٰى يٰسٓ حَبِيْبِ اللّٰهِ، تَوَسَّلْنَا بِبِسْمِ اللّٰهِ وَبِالْهَادِيْ رَسُوْلِ اللّٰهِ وَكُلِّ مُجَاهِدٍ لِلّٰهِ بِأَهْلِ الْبَدْرِ يَا اَللّٰهُ",
+      "latin": "Ṣalâtullâhi salâmullâh ‘alâ Ṭâhâ rasûlillâh, ṣalâtullâhi salâmullâh ‘alâ Yâsîn ḫabîbillâh. Tawassalnâ bibismillâh wa bil-hâdî rasûlillâh wa kulli mujâhidin lillâh bi-ahlil-badri yâ Allâh.",
+      "translation": "Rahmat dan salam Allah semoga tercurah atas Thaha utusan Allah dan Yasin kekasih Allah. Kami bertawasul dengan nama Allah, sang pembawa petunjuk Rasulullah, dan seluruh pejuang di jalan Allah bersama ahli Badar, ya Allah.",
+      "repeatCount": 3
+    }
+  ],
+  "161": [
+    {
+      "id": "sh_bariyyah",
+      "order": 1,
+      "title": "Shalawat Bariyyah (Shalawat Khairil Bariyyah)",
+      "arabic": "أَشْرَقَ الْكَوْنُ ابْتِهَاجًا بِوُجُوْدِ الْمُصْطَفٰى أَحْمَدْ، يَا خَيْرَ الْبَرِيَّةِ نَظْرَةً إِلَيَّ، مَا أَنْتَ إِلَّا كَنْزُ الْعَطِيَّةِ",
+      "latin": "Asyraqal-kaunubtihâjan biwujûdil-muṣṭafâ Aḫmad, yâ khairal-bariyyati naẓratan ilayya, mâ anta illâ kanzul-‘aṭiyyah.",
+      "translation": "Alam semesta bersinar gembira dengan kelahiran Nabi Muhammad al-Musthafa. Wahai sebaik-baik makhluk, pandanglah kami dengan penuh kasih.",
+      "repeatCount": 3
+    }
+  ],
+  "345": [
+    {
+      "id": "sh_basyair",
+      "order": 1,
+      "title": "Shalawat Basyairul Khairat",
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰى سَيِّدِنَا مُحَمَّدٍ الْبَشِيْرِ الْمُبَشِّرِ لِلْمُؤْمِنِيْنَ بِمَا قَالَ اللّٰهُ الْعَظِيْمُ وَبَشِّرِ الْمُؤْمِنِيْنَ",
+      "latin": "Allâhumma ṣalli wa sallim ‘alâ sayyidinâ Muḫammadinil-basyîril-mubasysyiri lil-mu’minîna bimâ qâlallâhul-‘aẓîmu wa basysyiril-mu’minîn.",
+      "translation": "Ya Allah, limpahkan shalawat dan salam atas Nabi Muhammad sang pembawa kabar gembira bagi orang-orang beriman.",
+      "repeatCount": 3
+    }
+  ],
+  "379": [
+    {
+      "id": "sh_busyra",
+      "order": 1,
+      "title": "Shalawat Busyra",
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَاحِبِ الْبُشْرٰى صَلَاةً تُبَشِّرُنَا بِهَا وَأَهْلَنَا وَأَوْلَادَنَا وَجَمِيْعَ مَشَايِخِنَا",
+      "latin": "Allâhumma ṣalli wa sallim ‘alâ sayyidinâ Muḫammadin ṣâḫibil-busyrâ ṣalâtan tubasysyirunâ bihâ wa ahlanâ wa aulâdanâ wa jamî‘a masyâyikhinâ.",
+      "translation": "Ya Allah, limpahkan shalawat dan salam kepada Nabi Muhammad pemilik kabar gembira, dengan shalawat yang menggembirakan kami, keluarga kami, anak-anak kami, dan seluruh guru kami.",
+      "repeatCount": 41
+    }
+  ],
+  "162": [
+    {
+      "id": "sh_farah",
+      "order": 1,
+      "title": "Shalawat Farah",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تَمْلَأُ قُلُوْبَنَا نُوْرًا وَفَرَحًا وَسُرُوْرًا",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan tamla’u qulûbanâ nûran wa faraḫan wa surûrâ.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad dengan shalawat yang memenuhi hati kami dengan cahaya, kegembiraan, dan ketenteraman.",
+      "repeatCount": 3
+    }
+  ],
+  "55": [
+    {
+      "id": "sh_fatih",
+      "order": 1,
+      "title": "Shalawat Fatih",
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلٰى سَيِّدِنَا مُحَمَّدٍ الْفَاتِحِ لِمَا أُغْلِقَ وَالْخَاتِمِ لِمَا سَبَقَ وَالنَّاصِرِ الْحَقِّ بِالْحَقِّ وَالْهَادِيْ إِلٰى صِرَاطِكَ الْمُسْتَقِيْمِ",
+      "latin": "Allâhumma ṣalli wa sallim wa bârik ‘alâ sayyidinâ Muḫammadinil-fâtiḫi limâ ughliqa wal-khâtimi limâ sabaqa wan-nâṣiril-ḫaqqi bil-ḫaqqi wal-hâdî ilâ ṣirâṭikal-mustaqîm.",
+      "translation": "Ya Allah, limpahkanlah shalawat, salam, dan keberkahan kepada Nabi Muhammad sang pembuka segala yang terkunci, penutup para nabi terdahulu, penolong kebenaran dengan kebenaran, dan penunjuk jalan-Mu yang lurus.",
+      "repeatCount": 3
+    }
+  ],
+  "373": [
+    {
+      "id": "sh_fihubbi",
+      "order": 1,
+      "title": "Shalawat Fi Hubbi Sayyidina Muhammad",
+      "arabic": "فِيْ حُبِّ سَيِّدِنَا مُحَمَّدْ نُوْرٍ لِّبَدْرِ الْهُدٰى مُتَمَّمْ، قَلْبِيْ يَحِنُّ إِلٰى مُحَمَّدْ مَا زَالَ مِنْ وَجْدِهِ مُتَيَّمْ",
+      "latin": "Fî ḫubbi sayyidinâ Muḫammad nûril libadril-hudâ mutammam, qalbî yaḫinnu ilâ Muḫammad mâ zâla min wajdihî mutayyam.",
+      "translation": "Dalam mencintai junjungan kami Nabi Muhammad, cahaya purnama petunjuk yang sempurna; hatiku senantiasa rindu kepada beliau.",
+      "repeatCount": 3
+    }
+  ],
+  "164": [
+    {
+      "id": "sh_ibrahimiyah",
+      "order": 1,
+      "title": "Shalawat Ibrahimiyah",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ وَعَلٰى آلِ مُحَمَّدٍ كَمَا صَلَّيْتَ عَلٰى إِبْرَاهِيْمَ وَعَلٰى آلِ إِبْرَاهِيْمَ إِنَّكَ حَمِيْدٌ مَجِيْدٌ",
+      "latin": "Allâhumma ṣalli ‘alâ Muḫammadin wa ‘alâ âli Muḫammadin kamâ ṣallaita ‘alâ Ibrâhîma wa ‘alâ âli Ibrâhîma innaka ḫamîdum majîd.",
+      "translation": "Ya Allah, limpahkanlah rahmat kepada Nabi Muhammad dan keluarganya sebagaimana Engkau limpahkan kepada Nabi Ibrahim dan keluarganya; sungguh Engkau Maha Terpuji lagi Maha Mulia.",
+      "repeatCount": 3
+    }
+  ],
+  "165": [
+    {
+      "id": "sh_syafii_1",
+      "order": 1,
+      "title": "Shalawat Imam asy-Syafi'i (1)",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مُحَمَّدٍ كُلَّمَا ذَكَرَهُ الذَّاكِرُوْنَ وَغَفَلَ عَنْ ذِكْرِهِ الْغَافِلُوْنَ",
+      "latin": "Allâhumma ṣalli ‘alâ Muḫammadin kullamâ dzakarahudz-dzâkirûna wa ghafala ‘an dzikrihil-ghâfilûn.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad setiap kali orang-orang yang berdzikir mengingatnya dan setiap kali orang-orang yang lalai melupakannya.",
+      "repeatCount": 3
+    }
+  ],
+  "166": [
+    {
+      "id": "sh_syafii_2",
+      "order": 1,
+      "title": "Shalawat Imam asy-Syafi'i (2)",
+      "arabic": "صَلَّى اللّٰهُ عَلٰى نَبِيِّنَا مُحَمَّدٍ عَدَدَ مَا ذَكَرَهُ الذَّاكِرُوْنَ الأَبْرَارُ وَصَلَّى اللّٰهُ عَلَيْهِ عَدَدَ مَا اْخْتَلَفَ اللَّيْلُ وَالنَّهَارُ",
+      "latin": "Ṣallallâhu ‘alâ nabiyyinâ Muḫammadin ‘adada mâ dzakarahudz-dzâkirûnal-abrâru wa ṣallallâhu ‘alaihi ‘adada makhtalafal-lailu wan-nahâr.",
+      "translation": "Semoga shalawat Allah tercurah atas Nabi Muhammad sebanyak jumlah orang baik yang mengingatnya dan sebanyak pergantian malam dan siang.",
+      "repeatCount": 3
+    }
+  ],
+  "167": [
+    {
+      "id": "sh_inqadz",
+      "order": 1,
+      "title": "Shalawat Inqadz Imam Nawawi",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تُنْقِذُنَا بِهَا مِنْ جَمِيْعِ الْأَهْوَالِ وَالْآفَاتِ وَتُبَلِّغُنَا بِهَا أَقْصَى الْغَايَاتِ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan tunqidzunâ bihâ min jamî‘il-ahwâli wal-âfât wa tuballighunâ bihâ aqṣal-ghâyât.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad yang menyelamatkan kami dari segala ketakutan dan bahaya serta menyampaikan kami kepada puncak tujuan mulia.",
+      "repeatCount": 3
+    }
+  ],
+  "168": [
+    {
+      "id": "sh_jalbir",
+      "order": 1,
+      "title": "Shalawat Jalbir Rizqi",
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى آلِهِ بِعَدَدِ أَنْوَاعِ الرِّزْقِ وَالْفُتُوْحَاتِ",
+      "latin": "Allâhumma ṣalli wa sallim wa bârik ‘alâ sayyidinâ Muḫammadin wa ‘alâ âlihî bi‘adadi anwâ‘ir-rizqi wal-futûḫât.",
+      "translation": "Ya Allah, limpahkan shalawat, salam, dan keberkahan atas Nabi Muhammad beserta keluarganya sebanyak aneka ragam rezeki dan pintu kebaikan.",
+      "repeatCount": 11
+    }
+  ],
+  "169": [
+    {
+      "id": "sh_kamaliyah",
+      "order": 1,
+      "title": "Shalawat Kamaliyah",
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى آلِهِ عَدَدَ كَمَالِ اللّٰهِ وَكَمَا يَلِيْقُ بِكَمَالِهِ",
+      "latin": "Allâhumma ṣalli wa sallim wa bârik ‘alâ sayyidinâ Muḫammadin wa ‘alâ âlihî ‘adada kamâlillâhi wa kamâ yalîqu bikamâlih.",
+      "translation": "Ya Allah, limpahkan shalawat, salam, dan berkah kepada Nabi Muhammad dan keluarganya sebanyak kesempurnaan Allah dan sebagaimana yang layak bagi kesempurnaan-Nya.",
+      "repeatCount": 10
+    }
+  ],
+  "170": [
+    {
+      "id": "sh_likhamsatun",
+      "order": 1,
+      "title": "Shalawat Li Khamsatun",
+      "arabic": "لِيْ خَمْسَةٌ أُطْفِيْ بِهَا حَرَّ الْوَبَاءِ الْحَاطِمَةِ، اَلْمُصْطَفٰى وَالْمُرْتَضٰى وَابْنَاهُمَا وَالْفَاطِمَةُ",
+      "latin": "Lî khamsatun uṭfî bihâ ḫarral-wabâ’il-ḫâṭimah, al-muṣṭafâ wal-murtaḍâ wabnâhumâ wal-Fâṭimah.",
+      "translation": "Aku bertawasul dengan lima pribadi mulia untuk memadamkan panasnya wabah yang membinasakan: Nabi al-Musthafa, Imam Ali al-Murtadha, kedua putra mereka (Hasan dan Husain), serta Sayyidah Fatimah.",
+      "repeatCount": 3
+    }
+  ],
+  "171": [
+    {
+      "id": "sh_luthf",
+      "order": 1,
+      "title": "Shalawat Luthf",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تَلْطُفُ بِنَا بِهَا فِيْ تَيْسِيْرِ كُلِّ عَسِيْرٍ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan talṭufu binâ bihâ fî taisîri kulli ‘asîr.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad dengan kelembutan-Mu dalam memudahkan setiap urusan yang sulit.",
+      "repeatCount": 3
+    }
+  ],
+  "316": [
+    {
+      "id": "sh_masyisyiyah",
+      "order": 1,
+      "title": "Shalawat Masyisyiyah (Syekh Abdussalam bin Masyisy)",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى مَنْ مِنْهُ انْشَقَّتِ الْأَسْرَارُ، وَانْفَلَقَتِ الْأَنْوَارُ، وَفِيْهِ ارْتَقَتِ الْحَقَائِقُ، وَتَنَزَّلَتْ عُلُوْمُ آدَمَ فَأَعْجَزَ الْخَلَائِقَ",
+      "latin": "Allâhumma ṣalli ‘alâ man minhunsyaqqatil-asrâru wanfalaqatil-anwâru wa fîhirtaqatil-ḫaqâ’iqu wa tanazzalat ‘ulûmu Âdama fa-a‘jazal-khalâ’iq.",
+      "translation": "Ya Allah, limpahkan shalawat atas beliau yang darinya terpancar rahasia-rahasia ketuhanan dan terbit cahaya-cahaya makrifat, serta pada dirinya berhimpun hakikat-hakikat kebenaran.",
+      "repeatCount": 1
+    }
+  ],
+  "56": [
+    {
+      "id": "sh_munjiyat",
+      "order": 1,
+      "title": "Shalawat Munjiyat",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تُنْجِيْنَا بِهَا مِنْ جَمِيْعِ الْأَهْوَالِ وَالْآفَاتِ وَتَقْضِيْ لَنَا بِهَا جَمِيْعَ الْحَاجَاتِ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan tunjînâ bihâ min jamî‘il-ahwâli wal-âfâti wa taqḍî lanâ bihâ jamî‘al-ḫâjât.",
+      "translation": "Ya Allah, limpahkan shalawat atas junjungan kami Nabi Muhammad dengan shalawat yang menyelamatkan kami dari segala ketakutan dan bencana serta memenuhi seluruh hajat kami.",
+      "repeatCount": 11
+    }
+  ],
+  "172": [
+    {
+      "id": "sh_nahdliyah",
+      "order": 1,
+      "title": "Shalawat Nahdliyah (KH. Hasan Abdul Wafi)",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تُرَغِّبُ وَتُنَشِّطُ وَتُحَمِّسُ بِهَا الْجِهَادَ لِإِحْيَاءِ وَإِعْلَاءِ دِيْنِ الْإِسْلَامِ وَإِظْهَارِ شَعَائِرِهِ عَلٰى طَرِيْقَةِ جَمْعِيَّةِ نَهْضَةِ الْعُلَمَاءِ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan turaghghibu wa tunasyyiṭu wa tuḫammisu bihal-jihâda li-iḫyâ’i wa i‘lâ’i dînil-islâmi wa iẓhâri sya‘â’irihî ‘alâ ṭarîqati jam‘iyyati Nahḍatil-‘Ulamâ’.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad dengan shalawat yang membangkitkan semangat perjuangan dalam menghidupkan dan meninggikan syiar Islam di atas manhaj Nahdlatul Ulama.",
+      "repeatCount": 3
+    }
+  ],
+  "57": [
+    {
+      "id": "sh_nariyah",
+      "order": 1,
+      "title": "Shalawat Nariyah (Kamilah)",
+      "arabic": "اَللّٰهُمَّ صَلِّ صَلَاةً كَامِلَةً وَسَلِّمْ سَلَامًا تَامًّا عَلٰى سَيِّدِنَا مُحَمَّدِ الَّذِيْ تَنْحَلُّ بِهِ الْعُقَدُ وَتَنْفَرِجُ بِهِ الْكُرَبُ وَتُقْضٰى بِهِ الْحَوَائِجُ",
+      "latin": "Allâhumma ṣalli ṣalâtan kâmilatan wa sallim salâman tâmman ‘alâ sayyidinâ Muḫammadinil-ladzî tanḫallu bihil-‘uqadu wa tanfariju bihil-kurabu wa tuqḍâ bihil-ḫawâ’ij.",
+      "translation": "Ya Allah, limpahkanlah shalawat yang sempurna dan salam yang paripurna atas junjungan kami Nabi Muhammad yang dengannya terurai segala ikatan kesulitan, terlapangkan kesedihan, dan terpenuhi segala kebutuhan.",
+      "repeatCount": 11
+    }
+  ],
+  "157": [
+    {
+      "id": "sh_nurdzati",
+      "order": 1,
+      "title": "Shalawat Nur Dzati",
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلٰى سَيِّدِنَا مُحَمَّدٍ النُّوْرِ الذَّاتِيْ وَالسِّرِّ السَّارِيْ فِيْ سَائِرِ الْأَسْمَاءِ وَالصِّفَاتِ",
+      "latin": "Allâhumma ṣalli wa sallim wa bârik ‘alâ sayyidinâ Muḫammadinin-nûridz-dzâtî was-sirris-sârî fî sâ’iril-asmâ’i waṣ-ṣifât.",
+      "translation": "Ya Allah, limpahkan shalawat, salam, dan berkah kepada Nabi Muhammad sang cahaya dzat dan rahasia yang mengalir dalam seluruh asma dan sifat-Nya.",
+      "repeatCount": 3
+    }
+  ],
+  "173": [
+    {
+      "id": "sh_nurilanwar",
+      "order": 1,
+      "title": "Shalawat Nuril Anwar (Sayyid Ahmad al-Badawi)",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى نُوْرِ الْأَنْوَارِ وَسِرِّ الْأَسْرَارِ وَتِرْيَاقِ الْأَغْيَارِ وَمِفْتَاحِ بَابِ الْيَسَارِ سَيِّدِنَا مُحَمَّدٍ الْمُخْتَارِ",
+      "latin": "Allâhumma ṣalli ‘alâ nûril-anwâri wa sirril-asrâri wa tiryâqil-aghyâri wa miftâḫi bâbil-yasâri sayyidinâ Muḫammadinil-mukhtâr.",
+      "translation": "Ya Allah, limpahkan shalawat atas cahaya segala cahaya, rahasia segala rahasia, penawar hati, dan kunci pintu kemudahan, yaitu junjungan kami Nabi Muhammad pilihan-Mu.",
+      "repeatCount": 3
+    }
+  ],
+  "369": [
+    {
+      "id": "sh_rifaiyah",
+      "order": 1,
+      "title": "Shalawat Rifa'iyah (Jauharatul Asrar)",
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلٰى نُوْرِكَ الْأَسْبَقِ وَصِرَاطِكَ الْمُحَقَّقِ سَيِّدِنَا مُحَمَّدٍ الَّذِيْ أَبْرَزْتَهُ رَحْمَةً شَامِلَةً",
+      "latin": "Allâhumma ṣalli wa sallim wa bârik ‘alâ nûrikal-asbaqi wa ṣirâṭikal-muḫaqqaqi sayyidinâ Muḫammadinil-ladzî abraztahû raḫmatan syâmilah.",
+      "translation": "Ya Allah, limpahkan shalawat, salam, dan keberkahan atas cahaya-Mu yang terdahulu dan jalan-Mu yang nyata, Nabi Muhammad sebagai rahmat semesta.",
+      "repeatCount": 3
+    }
+  ],
+  "314": [
+    {
+      "id": "sh_saadah",
+      "order": 1,
+      "title": "Shalawat Sa'adah",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَا فِيْ عِلْمِ اللّٰهِ صَلَاةً دَائِمَةً بِدَوَامِ مُلْكِ اللّٰهِ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ‘adada mâ fî ‘ilmillâhi ṣalâtan dâ’imatan bidawâmi mulkillâh.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad sebanyak segala sesuatu dalam ilmu Allah, shalawat yang kekal sekekal kerajaan Allah.",
+      "repeatCount": 3
+    }
+  ],
+  "174": [
+    {
+      "id": "sh_surur",
+      "order": 1,
+      "title": "Shalawat Surur",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تَمْلَأُ خَزَائِنَ اللّٰهِ نُوْرًا وَتَكُوْنُ لَنَا وَلِلْمُؤْمِنِيْنَ فَرَجًا وَفَرَحًا وَسُرُوْرًا",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan tamla’u khazâ’inallâhi nûran wa takûnu lanâ wa lil-mu’minîna farajan wa faraḫan wa surûrâ.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad yang memenuhi perbendaharaan Allah dengan cahaya dan menjadi kelapangan serta kebahagiaan bagi kami dan kaum mukminin.",
+      "repeatCount": 3
+    }
+  ],
+  "175": [
+    {
+      "id": "sh_kholil",
+      "order": 1,
+      "title": "Shalawat Syaikhona Kholil (Shalawat Ilmu & Khusyuk)",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تَجْعَلُنَا بِهَا مِنْ أَهْلِ الْعِلْمِ الظَّاهِرِ وَالْبَاطِنِ وَتَحْشُرُنَا بِعِبَادِكَ الصَّالِحِيْنَ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan taj‘alunâ bihâ min ahlil-‘ilmiẓ-ẓâhiri wal-bâṭini wa taḫsyurunâ bi‘ibâdikaṣ-ṣâliḫîn.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad yang menjadikan kami termasuk ahli ilmu lahir dan batin serta mengumpulkan kami bersama hamba-hamba-Mu yang saleh.",
+      "repeatCount": 3
+    }
+  ],
+  "176": [
+    {
+      "id": "sh_syifa",
+      "order": 1,
+      "title": "Shalawat Syifa'",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تَشْفِيْ بِهَا أَبْدَانَنَا وَقُلُوْبَنَا وَتُنَوِّرُ بِهَا أَبْصَارَنَا",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan tasyfî bihâ abdânanâ wa qulûbanâ wa tunawwiru bihâ abṣâranâ.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad yang menyembuhkan jasmani dan hati kami serta menyinari mata hati kami.",
+      "repeatCount": 7
+    }
+  ],
+  "177": [
+    {
+      "id": "sh_tafrijul",
+      "order": 1,
+      "title": "Shalawat Tafrijul Kurub",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَسَلِّمْ وَفَرِّجْ بِهَا كَرْبَنَا وَأَزِلْ بِهَا هَمَّنَا",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin wa sallim wa farrij bihâ karbanâ wa azil bihâ hammanâ.",
+      "translation": "Ya Allah, limpahkan shalawat dan salam atas Nabi Muhammad serta lapangkanlah kesusahan dan kesedihan kami dengannya.",
+      "repeatCount": 7
+    }
+  ],
+  "178": [
+    {
+      "id": "sh_tarhim",
+      "order": 1,
+      "title": "Shalawat Tarhim",
+      "arabic": "الصَّلَاةُ وَالسَّلَامُ عَلَيْكَ يَا إِمَامَ الْمُجَاهِدِيْنَ يَا رَسُوْلَ اللّٰهِ، الصَّلَاةُ وَالسَّلَامُ عَلَيْكَ يَا نَاصِرَ الْهُدٰى يَا خَيْرَ خَلْقِ اللّٰهِ",
+      "latin": "Aṣ-ṣalâtu was-salâmu ‘alaika yâ imâmal-mujâhidîn yâ rasûlallâh, aṣ-ṣalâtu was-salâmu ‘alaika yâ nâṣiral-hudâ yâ khaira khalqillâh.",
+      "translation": "Shalawat dan salam semoga tercurah atasmu wahai pemimpin para pejuang, wahai Rasulullah, wahai pembela petunjuk, wahai sebaik-baik makhluk Allah.",
+      "repeatCount": 1
+    }
+  ],
+  "385": [
+    {
+      "id": "sh_thariqiyah",
+      "order": 1,
+      "title": "Shalawat Thariqiyah",
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ عَلٰى سَيِّدِنَا مُحَمَّدٍ الَّذِيْ جَاءَ بِالْحَقِّ الْمُبِيْنِ وَهَدَانَا إِلٰى طَرِيْقِ الصَّالِحِيْنَ",
+      "latin": "Allâhumma ṣalli wa sallim ‘alâ sayyidinâ Muḫammadinil-ladzî jâ’a bil-ḫaqqil-mubîni wa hadânâ ilâ ṭarîqiṣ-ṣâliḫîn.",
+      "translation": "Ya Allah, limpahkan shalawat dan salam kepada Nabi Muhammad yang datang membawa kebenaran nyata dan membimbing kami menuju jalan orang-orang saleh.",
+      "repeatCount": 3
+    }
+  ],
+  "58": [
+    {
+      "id": "sh_thibbil",
+      "order": 1,
+      "title": "Shalawat Thibbil Qulub",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ طِبِّ الْقُلُوْبِ وَدَوَائِهَا، وَعَافِيَةِ الْأَبْدَانِ وَشِفَائِهَا، وَنُوْرِ الْأَبْصَارِ وَضِيَائِهَا، وَعَلٰى آلِهِ وَصَحْبِهِ وَسَلِّمْ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṭibbil-qulûbi wa dawâ’ihâ, wa ‘âfiyatil-abdâni wa syifâ’ihâ, wa nûril-abṣâri wa ḍiyâ’ihâ, wa ‘alâ âlihî wa ṣaḫbihî wa sallim.",
+      "translation": "Ya Allah, limpahkanlah shalawat kepada junjungan kami Nabi Muhammad sebagai penyembuh dan obat bagi hati, penyehat dan penawar bagi badan, serta cahaya dan sinar bagi penglihatan.",
+      "repeatCount": 7
+    }
+  ],
+  "516": [
+    {
+      "id": "sh_uhudiyah",
+      "order": 1,
+      "title": "Shalawat Uhudiyah",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَآلِهِ عَدَدَ أَهْلِ أُحُدٍ وَبَدْرٍ وَحُنَيْنٍ وَعَدَدَ كُلِّ نَبِيٍّ وَوَلِيٍّ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin wa âlihî ‘adada ahli Uḫudin wa Badrin wa Ḫunainin wa ‘adada kulli nabiyyin wa waliyy.",
+      "translation": "Ya Allah, limpahkan shalawat kepada Nabi Muhammad dan keluarganya sebanyak para syuhada Uhud, Badar, dan Hunain serta seluruh para nabi dan wali.",
+      "repeatCount": 3
+    }
+  ],
+  "155": [
+    {
+      "id": "asmaul_husna_1",
+      "order": 1,
+      "title": "Pembukaan & 99 Asmaul Husna",
+      "arabic": "هُوَ اللّٰهُ الَّذِيْ لَا إِلٰهَ إِلَّا هُوَ الرَّحْمٰنُ الرَّحِيْمُ الْمَلِكُ الْقُدُّوْسُ السَّلَامُ الْمُؤْمِنُ الْمُهَيْمِنُ الْعَزِيْزُ الْجَبَّارُ الْمُتَكَبِّرُ الْخَالِقُ الْبَارِئُ الْمُصَوِّرُ الْغَفَّارُ الْقَهَّارُ الْوَهَّابُ الرَّزَّاقُ الْفَتَّاحُ الْعَلِيْمُ",
+      "latin": "Huwallâhul-ladzî lâ ilâha illâ huwar-Raḫmânur-Raḫîmul-Malikul-Quddûsus-Salâmul-Mu’minul-Muhaiminul-‘Azîzul-Jabbârul-Mutakabbir...",
+      "translation": "Dialah Allah, tiada tuhan selain Dia: Yang Maha Pengasih, Maha Penyayang, Maharaja, Maha Suci, Maha Sejahtera, Maha Terpercaya, Maha Pemelihara, Maha Perkasa...",
+      "repeatCount": 1
+    },
+    {
+      "id": "asmaul_husna_2",
+      "order": 2,
+      "title": "Dzikrul Jalalah (Yâ Allâh)",
+      "arabic": "يَا اَللّٰهُ يَا رَحْمٰنُ يَا رَحِيْمُ يَا حَيُّ يَا قَيُّوْمُ يَا ذَا الْجَلَالِ وَالْإِكْرَامِ",
+      "latin": "Yâ Allâhu yâ raḫmânu yâ raḫîmu yâ ḫayyu yâ qayyûmu yâ dzal-jalâli wal-ikrâm.",
+      "translation": "Wahai Allah Yang Maha Pengasih, Maha Penyayang, Maha Hidup, Maha Mengurus, dan Pemilik Keagungan serta Kemuliaan.",
+      "repeatCount": 33
+    }
+  ],
+  "372": [
+    {
+      "id": "nadham_ali_maksum",
+      "order": 1,
+      "title": "Nadham Asmaul Husna (KH. Ali Maksum Krapyak)",
+      "arabic": "بِسْمِ اللّٰهِ بَدَأْنَا وَالْحَمْدُ لِرَبِّنَا، وَالصَّلَاةُ وَالسَّلَامُ لِلنَّبِيِّ حَبِيْبِنَا، يَا اَللّٰهُ يَا رَبَّنَا أَنْتَ مَقْصُوْدُنَا رِضَاكَ مَطْلُوْبُنَا دُنْيَانَا وَأُخْرَانَا",
+      "latin": "Bismillâhi bada’nâ wal-ḫamdu lirabbinâ, waṣ-ṣalâtu was-salâmu lin-nabiyyi ḫabîbinâ. Yâ Allâhu yâ rabbanâ anta maqṣûdunâ riḍâka maṭlûbunâ dunyânâ wa ukhrânâ.",
+      "translation": "Dengan nama Allah kami memulai dan segala puji bagi Tuhan kami; shalawat serta salam bagi Nabi kekasih kami. Ya Allah Tuhan kami, Engkaulah tujuan kami dan keridhaan-Mu yang kami harapkan di dunia dan akhirat.",
+      "repeatCount": 1
+    }
+  ],
+  "370": [
+    {
+      "id": "nadham_amdjad",
+      "order": 1,
+      "title": "Nadham Asmaul Husna (KH. Amdjad Al-Hafidz)",
+      "arabic": "نَسْأَلُكَ يَا مَنْ هُوَ اللّٰهُ الَّذِيْ لَا إِلٰهَ إِلَّا هُوَ الرَّحْمٰنُ الرَّحِيْمُ الْمَلِكُ الْقُدُّوْسُ السَّلَامُ",
+      "latin": "Nas’aluka yâ man huwallâhul-ladzî lâ ilâha illâ huwar-raḫmânur-raḫîmul-malikul-quddûsus-salâm...",
+      "translation": "Kami bermohon kepada-Mu dengan perantara seluruh nama indah-Mu (Asmaul Husna) agar Engkau limpahkan ilmu, keberkahan, dan husnul khatimah.",
+      "repeatCount": 1
+    }
+  ],
+  "154": [
+    {
+      "id": "hizib_autad",
+      "order": 1,
+      "title": "Hizib Autad (Syekh Abdul Qadir al-Jailani)",
+      "arabic": "اَللّٰهُ الْكَافِيْ رَبُّنَا الْكَافِيْ قَصَدْنَا الْكَافِيْ وَجَدْنَا الْكَافِيْ لِكُلٍّ كَافِيْ كَفَانَا الْكَافِيْ وَنِعْمَ الْكَافِيْ اَلْحَمْدُ لِلّٰهِ، حَسْبُنَا اللّٰهُ وَنِعْمَ الْوَكِيْلُ",
+      "latin": "Allâhul-kâfî rabbunal-kâfî qaṣadnal-kâfî wajadnal-kâfî likullin kâfî kafânal-kâfî wa ni‘mal-kâfî al-ḫamdulillâh, ḫasbunallâhu wa ni‘mal-wakîl.",
+      "translation": "Allah Yang Maha Mencukupi, Tuhan kami Maha Mencukupi; kepada Yang Maha Mencukupi kami menuju dan mencukupi segala urusan kami.",
+      "repeatCount": 7
+    }
+  ],
+  "246": [
+    {
+      "id": "hizib_barr",
+      "order": 1,
+      "title": "Hizib al-Barr (Imam Abul Hasan asy-Syadzili)",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ، وَإِذَا جَاءَكَ الَّذِيْنَ يُؤْمِنُوْنَ بِآيَاتِنَا فَقُلْ سَلَامٌ عَلَيْكُمْ، اَللّٰهُمَّ إِنِّيْ أَسْأَلُكَ بِنُوْرِ وَجْهِكَ الْكَرِيْمِ أَنْ تَحْفَظَنَا فِيْ بَرِّكَ وَبَحْرِكَ",
+      "latin": "Bismillâhir-raḫmânir-raḫîm. Wa idzâ jâ’akal-ladzîna yu’minûna bi’âyâtinâ faqul salâmun ‘alaikum. Allâhumma innî as’aluka binûri wajhikal-karîm an taḫfaẓanâ fî barrika wa baḫrik.",
+      "translation": "Ya Allah, dengan cahaya wajah-Mu yang mulia, lindungilah kami di daratan maupun di lautan serta tetapkan iman dalam hati kami.",
+      "repeatCount": 1
+    }
+  ],
+  "62": [
+    {
+      "id": "hizib_bahr",
+      "order": 1,
+      "title": "Hizib Bahr (Imam Abul Hasan asy-Syadzili)",
+      "arabic": "يَا اَللّٰهُ يَا عَلِيُّ يَا عَظِيْمُ يَا حَلِيْمُ يَا عَلِيْمُ، أَنْتَ رَبِّيْ وَعِلْمُكَ حَسْبِيْ، فَنِعْمَ الرَّبُّ رَبِّيْ وَنِعْمَ الْحَسْبُ حَسْبِيْ، سَخِّرْ لَنَا هٰذَا الْبَحْرَ كَمَا سَخَّرْتَ الْبَحْرَ لِمُوْسٰى",
+      "latin": "Yâ Allâhu yâ ‘aliyyu yâ ‘aẓîmu yâ ḫalîmu yâ ‘alîm, anta rabbî wa ‘ilmuka ḫasbî, fani‘mar-rabbu rabbî wa ni‘mal-ḫasbu ḫasbî, sakhkhir lanâ hâdzal-baḫra kamâ sakhkhartal-baḫra li-Mûsâ.",
+      "translation": "Ya Allah Yang Maha Tinggi, Maha Agung, Maha Penyantun lagi Maha Mengetahui; Engkaulah Tuhanku dan ilmu-Mu cukup bagiku. Tundukkanlah urusan duniawi ini sebagaimana Engkau tundukkan lautan bagi Nabi Musa.",
+      "repeatCount": 1
+    }
+  ],
+  "511": [
+    {
+      "id": "hizib_ghazali",
+      "order": 1,
+      "title": "Hizib Imam al-Ghazali",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ، اَللّٰهُمَّ إِنِّيْ أَسْأَلُكَ بِحَقِّ اسْمِكَ الْعَظِيْمِ أَنْ تَشْرَحَ صَدْرِيْ وَتُيَسِّرَ أَمْرِيْ وَتَحْفَظَنِيْ مِنْ كُلِّ سُوْءٍ",
+      "latin": "Allâhumma innî as’aluka biḫaqqismikal-‘aẓîm an tasyraḫa ṣadrî wa tuyassira amrî wa taḫfaẓanî min kulli sû’.",
+      "translation": "Ya Allah, dengan hak asma-Mu yang agung, lapangkanlah dadaku, mudahkanlah urusanku, dan jagalah aku dari segala keburukan.",
+      "repeatCount": 3
+    }
+  ],
+  "65": [
+    {
+      "id": "hizib_jausyan",
+      "order": 1,
+      "title": "Hizib Hirzul Jausyan",
+      "arabic": "اَللّٰهُمَّ إِنِّيْ أَسْأَلُكَ بِاسْمِكَ يَا اَللّٰهُ يَا رَحْمٰنُ يَا رَحِيْمُ يَا كَرِيْمُ يَا مُقِيْمُ، صَلِّ عَلٰى مُحَمَّدٍ وَآلِ مُحَمَّدٍ وَنَجِّنَا مِنَ النَّارِ يَا مُجِيْرُ",
+      "latin": "Allâhumma innî as’aluka bismika yâ Allâhu yâ raḫmânu yâ raḫîmu yâ karîmu yâ muqîm, ṣalli ‘alâ Muḫammadin wa âli Muḫammadin wa najjinâ minan-nâri yâ mujîr.",
+      "translation": "Ya Allah, dengan segala nama agung-Mu aku memohon kepada-Mu: selamatkanlah kami dari segala bahaya dunia dan siksa neraka, wahai Dzat Yang Maha Melindungi.",
+      "repeatCount": 1
+    }
+  ],
+  "63": [
+    {
+      "id": "hizib_nawawi",
+      "order": 1,
+      "title": "Hizib Imam an-Nawawi",
+      "arabic": "بِسْمِ اللّٰهِ، اَللّٰهُ أَكْبَرُ أَقُوْلُ عَلٰى نَفْسِيْ وَعَلٰى دِيْنِيْ وَعَلٰى أَهْلِيْ وَعَلٰى أَوْلَادِيْ وَعَلٰى مَالِيْ أَلْفَ لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللّٰهِ الْعَلِيِّ الْعَظِيْمِ",
+      "latin": "Bismillâh, Allâhu akbar aqûlu ‘alâ nafsî wa ‘alâ dînî wa ‘alâ ahlî wa ‘alâ aulâdî wa ‘alâ mâlî alfa lâ ḫaula wa lâ quwwata illâ billâhil-‘aliyyil-‘aẓîm.",
+      "translation": "Dengan nama Allah, Allah Maha Besar; aku bacakan perlindungan atas diriku, agamaku, keluargaku, anak-anakku, dan hartaku dengan seribu kalimat lâ ḫaula wa lâ quwwata illâ billâh.",
+      "repeatCount": 1
+    }
+  ],
+  "367": [
+    {
+      "id": "hizib_nashar_haddad",
+      "order": 1,
+      "title": "Hizib Nashar (Imam Abdullah al-Haddad)",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ، اَللّٰهُمَّ بِسَطْوَةِ جَبَرُوْتِ قَهْرِكَ وَبِسُرْعَةِ إِغَاثَةِ نَصْرِكَ انْصُرْنَا عَلٰى مَنْ بَغٰى عَلَيْنَا",
+      "latin": "Allâhumma bisaṭwati jabarûti qahrika wa bisur‘ati ighâtsati naṣrik, unṣurnâ ‘alâ man baghâ ‘alainâ.",
+      "translation": "Ya Allah, dengan keagungan kuasa-Mu dan cepatnya pertolongan-Mu, tolonglah kami terhadap siapa pun yang berbuat zalim kepada kami.",
+      "repeatCount": 1
+    }
+  ],
+  "61": [
+    {
+      "id": "hizib_nashar_syadzili",
+      "order": 1,
+      "title": "Hizib Nashar (Imam Abul Hasan asy-Syadzili)",
+      "arabic": "اَللّٰهُمَّ بِسَطْوَةِ جَبَرُوْتِ قَهْرِكَ وَبِسُرْعَةِ إِغَاثَةِ نَصْرِكَ وَبِغَيْرَتِكَ لِانْتِهَاكِ حُرُمَاتِكَ نَسْأَلُكَ يَا اَللّٰهُ يَا سَمِيْعُ يَا قَرِيْبُ يَا مُجِيْبُ",
+      "latin": "Allâhumma bisaṭwati jabarûti qahrika wa bisur‘ati ighâtsati naṣrika wa bighairatika lintihâki ḫurumâtika nas’aluka yâ Allâhu yâ samî‘u yâ qarîbu yâ mujîb.",
+      "translation": "Ya Allah, dengan keperkasaan kuasa-Mu dan kecepatan pertolongan-Mu, kami memohon kepada-Mu wahai Yang Maha Mendengar, Maha Dekat, dan Maha Mengabulkan.",
+      "repeatCount": 1
+    }
+  ],
+  "64": [
+    {
+      "id": "hizib_sakran",
+      "order": 1,
+      "title": "Hizib Sakran (Habib Ali bin Abi Bakar as-Sakran)",
+      "arabic": "اَللّٰهُمَّ إِنِّيْ احْتَطْتُ بِدَرْبِ اللّٰهِ طُوْلُهُ مَا شَاءَ اللّٰهُ قُفْلُهُ لَا إِلٰهَ إِلَّا اللّٰهُ بَابُهُ مُحَمَّدٌ رَسُوْلُ اللّٰهِ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ",
+      "latin": "Allâhumma inniḥtaṭtu bidarbillâhi ṭûluhû mâ syâ’allâh, qufluhû lâ ilâha illallâh, bâbuhû Muḫammadur-rasûlullâhi ṣallallâhu ‘alaihi wa sallam.",
+      "translation": "Ya Allah, aku membentengi diriku dengan benteng Allah yang panjangnya atas kehendak Allah, kuncinya Lâ ilâha illallâh, dan pintunya Nabi Muhammad utusan Allah.",
+      "repeatCount": 1
+    }
+  ],
+  "93": [
+    {
+      "id": "manaqib_1",
+      "order": 1,
+      "title": "Bab I: Pembukaan & Nasab Mulia Syekh Abdul Qadir al-Jilani",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ، اَلْحَمْدُ لِلّٰهِ الَّذِيْ شَرَّفَ أَوْلِيَاءَهُ بِأَنْوَاعِ الْكَرَامَاتِ، وَأَشْهَدُ أَنْ لَا إِلٰهَ إِلَّا اللّٰهُ",
+      "latin": "Bismillâhir-raḫmânir-raḫîm. Al-ḫamdulillâhil-ladzî syarrafa auliyâ’ahû bi’anwâ‘il-karâmât...",
+      "translation": "Segala puji bagi Allah yang memuliakan para kekasih-Nya dengan berbagai karomah; mengisahkan nasab suci Syekh Abdul Qadir al-Jilani yang bersambung kepada Sayyidina Hasan dan Husain.",
+      "repeatCount": 1
+    }
+  ],
+  "94": [
+    {
+      "id": "manaqib_2",
+      "order": 1,
+      "title": "Bab II: Kelahiran dan Masa Kecil Syekh Abdul Qadir al-Jilani",
+      "arabic": "اَللّٰهُمَّ انْشُرْ نَفَحَاتِ الرِّضْوَانِ عَلَيْهِ وَأَمِدَّنَا بِالْأَسْرَارِ الَّتِيْ أَوْدَعْتَهَا لَدَيْهِ",
+      "latin": "Allâhummansyur nafaḫâtir-riḍwâni ‘alaihi wa amiddanâ bil-asrâril-latî auda‘tahâ ladaih.",
+      "translation": "Ya Allah, sebarkanlah keharuman keridhaan-Mu atas beliau dan limpahkan kepada kami rahasia keberkahan yang Engkau titipkan kepadanya. Dikisahkan beliau lahir di Jilan pada malam Ramadhan.",
+      "repeatCount": 1
+    }
+  ],
+  "95": [
+    {
+      "id": "manaqib_3",
+      "order": 1,
+      "title": "Bab III: Kejujuran dan Menuntut Ilmu di Baghdad",
+      "arabic": "اَللّٰهُمَّ ارْزُقْنَا الصِّدْقَ فِي الْقَوْلِ وَالْعَمَلِ بِبَرَكَةِ الشَّيْخِ عَبْدِ الْقَادِرِ الْجِيْلَانِيِّ",
+      "latin": "Allâhummarzuqnaṣ-ṣidqa fil-qauli wal-‘amali bibarakatisy-Syaikh ‘Abdil-Qâdir al-Jîlânî.",
+      "translation": "Ya Allah, karuniakanlah kami kejujuran dalam ucapan dan perbuatan. Dikisahkan kejujuran beliau sejak muda meluluhkan hati para perampok hingga bertaubat.",
+      "repeatCount": 1
+    }
+  ],
+  "103": [
+    {
+      "id": "manaqib_4",
+      "order": 1,
+      "title": "Bab IV: Mujahadah & Ketekunan Ibadah",
+      "arabic": "سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ، اَللّٰهُمَّ اجْعَلْنَا مِنَ الْمُجْتَهِدِيْنَ فِيْ طَاعَتِكَ",
+      "latin": "Subḫânallâhi wal-ḫamdulillâh, Allâhummaj‘alnâ minal-mujtahidîna fî ṭâ‘atik.",
+      "translation": "Ya Allah, jadikanlah kami termasuk hamba yang bersungguh-sungguh dalam ketaatan kepada-Mu sebagaimana ketekunan ibadah Syekh Abdul Qadir.",
+      "repeatCount": 1
+    }
+  ],
+  "104": [
+    {
+      "id": "manaqib_5",
+      "order": 1,
+      "title": "Bab V: Akhlak Luhur & Kasih Sayang terhadap Fakir Miskin",
+      "arabic": "اَللّٰهُمَّ حَسِّنْ أَخْلَاقَنَا كَمَا حَسَّنْتَ خَلْقَنَا وَارْزُقْنَا السَّخَاءَ وَالْمَحَبَّةَ",
+      "latin": "Allâhumma ḫassin akhlâqanâ kamâ ḫassanta khalqanâ warzuqnas-sakhâ’a wal-maḫabbah.",
+      "translation": "Ya Allah, perindah akhlak kami sebagaimana Engkau perindah rupa kami, dan karuniakanlah sifat dermawan serta kasih sayang kepada sesama.",
+      "repeatCount": 1
+    }
+  ],
+  "110": [
+    {
+      "id": "manaqib_6",
+      "order": 1,
+      "title": "Bab VI: Majelis Ilmu & Taubatnya Banyak Manusia",
+      "arabic": "اَللّٰهُمَّ انْفَعْنَا بِعُلُوْمِهِمْ وَأَمِدَّنَا بِأَنْوَارِهِمْ فِي الدُّنْيَا وَالْآخِرَةِ",
+      "latin": "Allâhummanfa‘nâ bi‘ulûmihim wa amiddanâ bi’anwârihim fid-dunyâ wal-âkhirah.",
+      "translation": "Ya Allah, berilah kami kemanfaatan dari ilmu para ulama dan wali-Mu serta limpahkan cahaya petunjuk di dunia dan akhirat.",
+      "repeatCount": 1
+    }
+  ],
+  "180": [
+    {
+      "id": "manaqib_7",
+      "order": 1,
+      "title": "Bab VII: Karomah & Doa untuk Murid-Murid Beliau",
+      "arabic": "اَللّٰهُمَّ انْشُرْ نَفَحَاتِ الرِّضْوَانِ عَلَيْهِ وَتَقَبَّلْ دُعَاءَنَا بِبَرَكَةِ أَوْلِيَائِكَ الصَّالِحِيْنَ",
+      "latin": "Allâhummansyur nafaḫâtir-riḍwâni ‘alaihi wa taqabbal du‘â’anâ bibarakati auliyâ’ikaṣ-ṣâliḫîn.",
+      "translation": "Ya Allah, sebarkanlah rahmat keridhaan-Mu atas beliau dan kabulkanlah doa kami dengan keberkahan para kekasih-Mu yang saleh.",
+      "repeatCount": 1
+    }
+  ],
+  "181": [
+    {
+      "id": "manaqib_8",
+      "order": 1,
+      "title": "Doa Penutup Manaqib Syekh Abdul Qadir al-Jilani",
+      "arabic": "اَللّٰهُمَّ بِجَاهِ نَبِيِّكَ مُحَمَّدٍ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ وَبِحُرْمَةِ عَبْدِكَ الشَّيْخِ عَبْدِ الْقَادِرِ الْجِيْلَانِيِّ، اِغْفِرْ لَنَا ذُنُوْبَنَا وَيَسِّرْ أُمُوْرَنَا وَوَسِّعْ أَرْزَاقَنَا",
+      "latin": "Allâhumma bijâhi nabiyyika Muḫammadin ṣallallâhu ‘alaihi wa sallam wa biḫurmati ‘abdikasy-Syaikh ‘Abdil-Qâdir al-Jîlânî, ighfir lanâ dzunûbanâ wa yassir umûranâ wa wassi‘ arzâqanâ.",
+      "translation": "Ya Allah, dengan kemuliaan Nabi-Mu Muhammad dan kehormatan hamba-Mu Syekh Abdul Qadir al-Jilani, ampunilah dosa kami, mudahkan urusan kami, dan luaskan rezeki kami.",
+      "repeatCount": 1
+    }
+  ],
+  "182": [
+    {
+      "id": "manaqib_9",
+      "order": 1,
+      "title": "Qasidah 'Ibâdallâh Rijâlallâh",
+      "arabic": "عِبَادَ اللّٰهِ رِجَالَ اللّٰهِ، أَغِيْثُوْنَا لِأَجْلِ اللّٰهِ، وَكُوْنُوْا عَوْنَنَا لِلّٰهِ، عَسٰى نَحْظٰى بِفَضْلِ اللّٰهِ",
+      "latin": "‘Ibâdallâhi rijâlallâh, aghîtsûnâ li’ajlillâh, wa kûnû ‘aunanâ lillâh, ‘asâ naḫẓâ bifaḍlillâh.",
+      "translation": "Wahai para hamba Allah yang saleh, bantulah kami dalam kebaikan karena Allah, semoga kami meraih anugerah karunia Allah.",
+      "repeatCount": 3
+    }
+  ],
+  "183": [
+    {
+      "id": "dalail_tawasul",
+      "order": 1,
+      "title": "Tawasul Pembuka Dalailul Khairat",
+      "arabic": "اَلْفَاتِحَةَ إِلٰى حَضْرَةِ النَّبِيِّ مُحَمَّدٍ صَلَّى اللّٰهُ عَلَيْهِ وَسَلَّمَ وَإِلٰى رُوْحِ الْإِمَامِ مُحَمَّدِ بْنِ سُلَيْمَانَ الْجَزُوْلِيِّ",
+      "latin": "Al-Fâtiḫah ilâ ḫaḍratin-nabiyyi Muḫammadin ṣallallâhu ‘alaihi wa sallam wa ilâ rûḫil-Imâm Muḫammad bin Sulaimân al-Jazûlî.",
+      "translation": "Membaca Surat Al-Fatihah untuk Nabi Muhammad ﷺ serta Imam Muhammad bin Sulaiman al-Jazuli penyusun kitab Dalailul Khairat.",
+      "repeatCount": 1
+    }
+  ],
+  "184": [
+    {
+      "id": "dalail_asma",
+      "order": 1,
+      "title": "Asmaul Husna Pembuka Dalailul Khairat",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ، هُوَ اللّٰهُ الَّذِيْ لَا إِلٰهَ إِلَّا هُوَ الرَّحْمٰنُ الرَّحِيْمُ الْمَلِكُ الْقُدُّوْسُ السَّلَامُ",
+      "latin": "Huwallâhul-ladzî lâ ilâha illâ huwar-Raḫmânur-Raḫîmul-Malikul-Quddûsus-Salâm...",
+      "translation": "Membaca 99 nama Allah yang agung sebagai pengantar munajat sebelum membaca shalawat Dalailul Khairat.",
+      "repeatCount": 1
+    }
+  ],
+  "185": [
+    {
+      "id": "dalail_muqaddimah",
+      "order": 1,
+      "title": "Muqaddimah Dalailul Khairat",
+      "arabic": "اَلْحَمْدُ لِلّٰهِ الَّذِيْ هَدَانَا لِلْإِيْمَانِ وَالْإِسْلَامِ، وَالصَّلَاةُ وَالسَّلَامُ عَلٰى سَيِّدِنَا مُحَمَّدٍ نَبِيِّهِ الَّذِي اسْتَنْقَذَنَا بِهِ مِنْ عِبَادَةِ الْأَوْثَانِ وَالْأَصْنَامِ",
+      "latin": "Al-ḫamdulillâhil-ladzî hadânâ lil-îmâni wal-islâm, waṣ-ṣalâtu was-salâmu ‘alâ sayyidinâ Muḫammadin nabiyyihil-ladzistanqadzanâ bihî min ‘ibâdatil-autsâni wal-aṣnâm.",
+      "translation": "Segala puji bagi Allah yang membimbing kami kepada iman dan Islam, serta shalawat atas Nabi Muhammad ﷺ.",
+      "repeatCount": 1
+    }
+  ],
+  "186": [
+    {
+      "id": "dalail_201",
+      "order": 1,
+      "title": "201 Nama Agung Rasulullah ﷺ",
+      "arabic": "اَللّٰهُمَّ صَلِّ وَسَلِّمْ وَبَارِكْ عَلٰى مَنْ اسْمُهُ سَيِّدُنَا مُحَمَّدٌ، سَيِّدُنَا أَحْمَدُ، سَيِّدُنَا حَامِدٌ، سَيِّدُنَا مَحْمُوْدٌ، سَيِّدُنَا الْحَاشِرُ، سَيِّدُنَا الْعَاقِبُ",
+      "latin": "Allâhumma ṣalli wa sallim wa bârik ‘alâ manismuhû sayyidunâ Muḫammad, Aḫmad, Ḫâmid, Maḫmûd, al-Ḫâsyir, al-‘Âqib...",
+      "translation": "Ya Allah, limpahkan shalawat, salam, dan keberkahan atas beliau yang bernama agung Muhammad, Ahmad, Hamid, Mahmud, al-Hasyir, dan al-‘Aqib...",
+      "repeatCount": 1
+    }
+  ],
+  "187": [
+    {
+      "id": "dalail_selasa",
+      "order": 1,
+      "title": "Hizib Dalailul Khairat Hari Selasa",
+      "arabic": "اَللّٰهُمَّ إِنِّيْ أَسْأَلُكَ مِنْ خَيْرِ مَا تَعْلَمُ وَأَعُوْذُ بِكَ مِنْ شَرِّ مَا تَعْلَمُ، اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ صَلَاةً تَكُوْنُ لَكَ رِضًا وَلِحَقِّهِ أَدَاءً",
+      "latin": "Allâhumma innî as’aluka min khairi mâ ta‘lamu wa a‘ûdzu bika min syarri mâ ta‘lam. Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ṣalâtan takûnu laka riḍan wa liḫaqqihî adâ’â.",
+      "translation": "Ya Allah, aku memohon kebaikan yang Engkau ketahui, dan limpahkanlah shalawat atas Nabi Muhammad sebagai wujud keridhaan-Mu dan penunaian hak beliau.",
+      "repeatCount": 1
+    }
+  ],
+  "205": [
+    {
+      "id": "dalail_rabu",
+      "order": 1,
+      "title": "Hizib Dalailul Khairat Hari Rabu",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَآلِ سَيِّدِنَا مُحَمَّدٍ مِلْءَ السَّمَاوَاتِ وَمِلْءَ الْأَرْضِ وَمِلْءَ مَا شِئْتَ مِنْ شَيْءٍ بَعْدُ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin wa âli sayyidinâ Muḫammadin mil’as-samâwâti wa mil’al-arḍi wa mil’a mâ syi’ta min syai’in ba‘d.",
+      "translation": "Ya Allah, limpahkan shalawat kepada Nabi Muhammad dan keluarganya sepenuh langit, sepenuh bumi, dan sepenuh segala sesuatu yang Engkau kehendaki.",
+      "repeatCount": 1
+    }
+  ],
+  "206": [
+    {
+      "id": "dalail_kamis",
+      "order": 1,
+      "title": "Hizib Dalailul Khairat Hari Kamis",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى رُوْحِ سَيِّدِنَا مُحَمَّدٍ فِي الْأَرْوَاحِ، وَعَلٰى جَسَدِهِ فِي الْأَجْسَادِ، وَعَلٰى قَبْرِهِ فِي الْقُبُوْرِ",
+      "latin": "Allâhumma ṣalli ‘alâ rûḫi sayyidinâ Muḫammadin fil-arwâḫ, wa ‘alâ jasadihî fil-ajsâd, wa ‘alâ qabrihî fil-qubûr.",
+      "translation": "Ya Allah, limpahkan shalawat atas ruh junjungan kami Nabi Muhammad di antara sekalian ruh, atas jasadnya di antara sekalian jasad, dan atas makamnya di antara sekalian makam.",
+      "repeatCount": 1
+    }
+  ],
+  "207": [
+    {
+      "id": "dalail_jumat",
+      "order": 1,
+      "title": "Hizib Dalailul Khairat Hari Jumat",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَنْ صَلّٰى عَلَيْهِ، وَصَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ عَدَدَ مَنْ لَمْ يُصَلِّ عَلَيْهِ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ‘adada man ṣallâ ‘alaih, wa ṣalli ‘alâ sayyidinâ Muḫammadin ‘adada man lam yuṣalli ‘alaih.",
+      "translation": "Ya Allah, limpahkan shalawat kepada Nabi Muhammad sebanyak orang yang bershalawat kepadanya dan sebanyak orang yang belum bershalawat kepadanya.",
+      "repeatCount": 1
+    }
+  ],
+  "208": [
+    {
+      "id": "dalail_sabtu",
+      "order": 1,
+      "title": "Hizib Dalailul Khairat Hari Sabtu",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ بَحْرِ أَنْوَارِكَ وَمَعْدِنِ أَسْرَارِكَ وَلِسَانِ حُجَّتِكَ وَعَرُوْسِ مَمْلَكَتِكَ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin baḫri anwârika wa ma‘dini asrârika wa lisâni ḫujjatika wa ‘arûsi mamlakatik.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad lautan cahaya-Mu, tambang rahasia-Mu, juru bicara hujjah-Mu, dan permata kerajaan-Mu.",
+      "repeatCount": 1
+    }
+  ],
+  "209": [
+    {
+      "id": "dalail_ahad",
+      "order": 1,
+      "title": "Hizib Dalailul Khairat Hari Ahad",
+      "arabic": "اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَآلِ سَيِّدِنَا مُحَمَّدٍ مَا اخْتَلَفَ الْمَلَوَانِ وَتَعَاقَبَ الْعَصْرَانِ وَكَرَّ الْجَدِيْدَانِ",
+      "latin": "Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin wa âli sayyidinâ Muḫammadin makhtalafal-malawâni wa ta‘âqabal-‘aṣrâni wa karral-jadîdân.",
+      "translation": "Ya Allah, limpahkan shalawat kepada Nabi Muhammad dan keluarganya sepanjang pergantian siang dan malam.",
+      "repeatCount": 1
+    }
+  ],
+  "210": [
+    {
+      "id": "dalail_senin",
+      "order": 1,
+      "title": "Hizib Dalailul Khairat Hari Senin",
+      "arabic": "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ، صَلَّى اللّٰهُ عَلٰى سَيِّدِنَا مُحَمَّدٍ وَعَلٰى آلِهِ وَصَحْبِهِ وَسَلَّمَ، اَللّٰهُمَّ صَلِّ عَلٰى سَيِّدِنَا مُحَمَّدٍ عَدَدَ أَوْرَاقِ الْأَشْجَارِ",
+      "latin": "Ṣallallâhu ‘alâ sayyidinâ Muḫammadin wa ‘alâ âlihî wa ṣaḫbihî wa sallam. Allâhumma ṣalli ‘alâ sayyidinâ Muḫammadin ‘adada aurâqil-asyjâr.",
+      "translation": "Ya Allah, limpahkan shalawat atas Nabi Muhammad beserta keluarga dan sahabatnya sebanyak daun-daun pepohonan dan tetes air hujan.",
+      "repeatCount": 1
+    }
+  ],
+  "212": [
+    {
+      "id": "dalail_doa",
+      "order": 1,
+      "title": "Doa Khatam Dalailul Khairat",
+      "arabic": "اَللّٰهُمَّ اشْرَحْ بِالصَّلَاةِ عَلَيْهِ صُدُوْرَنَا وَيَسِّرْ بِهَا أُمُوْرَنَا وَفَرِّجْ بِهَا هُمُوْمَنَا وَارْزُقْنَا شَفَاعَتَهُ يَوْمَ الْقِيَامَةِ",
+      "latin": "Allâhummasyraḫ biṣ-ṣalâti ‘alaihi ṣudûranâ wa yassir bihâ umûranâ wa farrij bihâ humûmanâ warzuqnâ syafâ‘atahû yaumal-qiyâmah.",
+      "translation": "Ya Allah, lapangkanlah dada kami dengan shalawat atas beliau, mudahkan urusan kami, hilangkan kesusahan kami, dan berilah kami syafaatnya di hari kiamat.",
+      "repeatCount": 1
+    }
+  ]
+}

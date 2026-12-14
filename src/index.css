@@ -1,0 +1,193 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/plus_jakarta_sans.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Amiri";
+  src: url("/assets/fonts/amiri.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/nu/fonts/Inter-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/nu/fonts/Inter-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/nu/fonts/Inter-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("/assets/nu/fonts/Inter-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "LPMQ Isep Misbah";
+  src: url("/assets/nu/fonts/LPMQ.woff2") format("woff2"),
+       url("/assets/nu/fonts/LPMQ.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NotoNaskhArabic";
+  src: url("/assets/nu/fonts/NotoNaskhArabic-Regular.ttf") format("truetype");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ArefRuqaa";
+  src: url("/assets/nu/fonts/ArefRuqaa-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ArefRuqaa";
+  src: url("/assets/nu/fonts/ArefRuqaa-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SurahName";
+  src: url("/assets/nu/fonts/SurahName.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "SurahQuranNU";
+  src: url("/assets/nu/fonts/SurahQuranNU.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  font-family: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Plus Jakarta Sans", "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-arabic,
+.font-arabic-lpmq {
+  font-family: "LPMQ Isep Misbah", "NotoNaskhArabic", "Amiri", "Traditional Arabic", "Scheherazade New", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1, "mark" 1, "mkmk" 1;
+  font-variant-ligatures: common-ligatures contextual;
+  line-height: 2.3;
+  padding-top: 0.2em;
+  padding-bottom: 0.2em;
+}
+
+.font-arabic-naskh {
+  font-family: "NotoNaskhArabic", "LPMQ Isep Misbah", "Amiri", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1, "mark" 1, "mkmk" 1;
+  line-height: 2.25;
+}
+
+.font-arabic-ruqaa {
+  font-family: "ArefRuqaa", "LPMQ Isep Misbah", "NotoNaskhArabic", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1, "mark" 1, "mkmk" 1;
+  line-height: 2.25;
+}
+
+.font-arabic-amiri {
+  font-family: "Amiri", "LPMQ Isep Misbah", "NotoNaskhArabic", serif;
+  direction: rtl;
+  unicode-bidi: isolate;
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1, "mark" 1, "mkmk" 1;
+  line-height: 2.25;
+}
+
+.font-surah-name {
+  font-family: "SurahName", "LPMQ Isep Misbah", "NotoNaskhArabic", serif;
+  font-feature-settings: "liga" 1, "clig" 1, "rlig" 1;
+  font-variant-ligatures: common-ligatures contextual;
+  line-height: 1.15;
+}
+
+.font-latin-inter {
+  font-family: "Inter", "Plus Jakarta Sans", sans-serif;
+}
+
+/* Subtle horizontal scrollbar for filter pills and cards */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Soft Autumn Blue Glassmorphism Utilities */
+.nyantri-glass {
+  background-color: var(--nyantri-glass, rgba(44, 78, 108, 0.34));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-color: var(--nyantri-glass-border, rgba(255, 248, 232, 0.22));
+  box-shadow: var(--nyantri-glass-shadow, 0 12px 32px rgba(10, 18, 28, 0.28));
+}
+
+.nyantri-glass-elevated {
+  background-color: var(--nyantri-glass-elevated, rgba(62, 101, 136, 0.40));
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-color: var(--nyantri-glass-border, rgba(255, 248, 232, 0.22));
+}
+
+.nyantri-glass-reading {
+  background-color: var(--nyantri-glass-reading, rgba(24, 45, 64, 0.84));
+  border-color: var(--nyantri-glass-border, rgba(255, 248, 232, 0.22));
+  box-shadow: 0 10px 26px rgba(8, 16, 26, 0.22);
+}
+
+select option {
+  background-color: var(--nyantri-select-bg, #132333);
+  color: var(--nyantri-select-fg, #F7F3EA);
+}
+
