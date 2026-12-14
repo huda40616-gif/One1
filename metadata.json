@@ -1,6 +1,8 @@
 {
-  "name": "UKHUWWAH",
-  "description": "Platform digital pesantren dan komunitas Islam yang menghubungkan pondok pesantren di Kabupaten Jember dan Indonesia dengan jaringan interaktif, UKHUWWAH AI, komunikasi antarpesantren, dan modul ibadah offline.",
+  "name": "Nyantri",
+  "description": "Platform digital pesantren dan komunitas Islam yang menghubungkan pondok pesantren di Kabupaten Jember dan Indonesia dengan jaringan interaktif, Nyantri AI, komunikasi antarpesantren, dan modul ibadah offline.",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
