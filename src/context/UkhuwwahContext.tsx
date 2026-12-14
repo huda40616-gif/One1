@@ -598,7 +598,8 @@ export const UkhuwwahProvider: React.FC<{ children: React.ReactNode }> = ({
 
     try {
       const localSnippets = findLocalIslamicSnippets(question);
-      const response = await fetch("/api/ai/stream", {
+      const apiBase = (import.meta.env.VITE_API_BASE_URL ?? "").replace(/\/+$/, "");
+      const response = await fetch(`${apiBase}/api/ai/stream`, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

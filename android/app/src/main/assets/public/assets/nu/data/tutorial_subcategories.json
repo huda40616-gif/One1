@@ -1,0 +1,672 @@
+{
+  "2": [
+    {
+      "id": 61,
+      "name": "Cara Menghilangkan Najis",
+      "category": {
+        "id": 2,
+        "name": "Bersuci"
+      }
+    },
+    {
+      "id": 62,
+      "name": "Cara Wudhu",
+      "category": {
+        "id": 2,
+        "name": "Bersuci"
+      }
+    },
+    {
+      "id": 63,
+      "name": "Cara Tayamum",
+      "category": {
+        "id": 2,
+        "name": "Bersuci"
+      }
+    },
+    {
+      "id": 64,
+      "name": "Cara Mandi Besar",
+      "category": {
+        "id": 2,
+        "name": "Bersuci"
+      }
+    },
+    {
+      "id": 65,
+      "name": "Cara Menyamak",
+      "category": {
+        "id": 2,
+        "name": "Bersuci"
+      }
+    },
+    {
+      "id": 66,
+      "name": "Bersuci saat Mengenakan Sepatu",
+      "category": {
+        "id": 2,
+        "name": "Bersuci"
+      }
+    },
+    {
+      "id": 67,
+      "name": "Cara Beristinja' (dengan air, tisu, atau benda lainnya)",
+      "category": {
+        "id": 2,
+        "name": "Bersuci"
+      }
+    }
+  ],
+  "3": [
+    {
+      "id": 1,
+      "name": "Cara Shalat Fardhu 5 Waktu",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 3,
+      "name": "Cara Shalat Jumat",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 5,
+      "name": "Cara Shalat Jenazah",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 6,
+      "name": "Cara Shalat Ghaib",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 7,
+      "name": "Cara Shalat Sunnah Wudhu",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 8,
+      "name": "Cara Shalat Tahajud",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 9,
+      "name": "Cara Shalat Dhuha",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 10,
+      "name": "Cara Shalat Isyraq",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 11,
+      "name": "Cara Shalat Tahiyyatul Masjid",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 12,
+      "name": "Cara Shalat Gerhana Matahari",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 13,
+      "name": "Cara Shalat Gerhana Bulan",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 14,
+      "name": "Cara Shalat Istisqa'",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 15,
+      "name": "Cara Shalat Mutlak",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 16,
+      "name": "Cara Shalat Sunnah Safar",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 17,
+      "name": "Cara Shalat Tarawih",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 18,
+      "name": "Cara Shalat Witir",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 19,
+      "name": "Cara Shalat Idul Fitri",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 20,
+      "name": "Cara Shalat Idul Adha",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 21,
+      "name": "Cara Shalat Tawaf",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 4,
+      "name": "Cara Shalat Rawatib",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 22,
+      "name": "Cara Shalat Hajat",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 23,
+      "name": "Cara Shalat Tasbih",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 24,
+      "name": "Cara Shalat Taubat",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 25,
+      "name": "Cara Shalat Jama'",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 26,
+      "name": "Cara Shalat Qashar",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 27,
+      "name": "Cara Shalat Istikharah",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    },
+    {
+      "id": 68,
+      "name": "Cara Shalat li Hurmatil Waqti",
+      "category": {
+        "id": 3,
+        "name": "Shalat"
+      }
+    }
+  ],
+  "8": [
+    {
+      "id": 81,
+      "name": "Panduan Zakat Perdagangan",
+      "category": {
+        "id": 8,
+        "name": "Zakat"
+      }
+    },
+    {
+      "id": 82,
+      "name": "Panduan Zakat Tanaman Pangan",
+      "category": {
+        "id": 8,
+        "name": "Zakat"
+      }
+    },
+    {
+      "id": 83,
+      "name": "Panduan Zakat Tambak",
+      "category": {
+        "id": 8,
+        "name": "Zakat"
+      }
+    },
+    {
+      "id": 84,
+      "name": "Panduan Zakat Perusahaan",
+      "category": {
+        "id": 8,
+        "name": "Zakat"
+      }
+    },
+    {
+      "id": 85,
+      "name": "Panduan Zakat Properti",
+      "category": {
+        "id": 8,
+        "name": "Zakat"
+      }
+    },
+    {
+      "id": 86,
+      "name": "Panduan Zakat Profesi",
+      "category": {
+        "id": 8,
+        "name": "Zakat"
+      }
+    },
+    {
+      "id": 87,
+      "name": "Panduan Zakat Tanaman Produktif",
+      "category": {
+        "id": 8,
+        "name": "Zakat"
+      }
+    },
+    {
+      "id": 88,
+      "name": "Panduan Zakat Peternakan",
+      "category": {
+        "id": 8,
+        "name": "Zakat"
+      }
+    },
+    {
+      "id": 89,
+      "name": "Panduan Zakat Simpanan Emas, Perak, dan Perhiasan",
+      "category": {
+        "id": 8,
+        "name": "Zakat"
+      }
+    },
+    {
+      "id": 90,
+      "name": "Panduan Zakat Fitrah",
+      "category": {
+        "id": 8,
+        "name": "Zakat"
+      }
+    }
+  ],
+  "4": [
+    {
+      "id": 31,
+      "name": "Cara Puasa Bulan Muharram",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    },
+    {
+      "id": 47,
+      "name": "Cara Puasa Rajab",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    },
+    {
+      "id": 48,
+      "name": "Cara Puasa Sya'ban",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    },
+    {
+      "id": 49,
+      "name": "Cara Puasa Ramadhan",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    },
+    {
+      "id": 50,
+      "name": "Cara Puasa Syawal",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    },
+    {
+      "id": 51,
+      "name": "Cara Puasa Bulan Dzulhijjah",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    },
+    {
+      "id": 52,
+      "name": "Cara Puasa Nazar",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    },
+    {
+      "id": 53,
+      "name": "Cara Puasa Senin-Kamis",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    },
+    {
+      "id": 54,
+      "name": "Cara Puasa Dawud",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    },
+    {
+      "id": 55,
+      "name": "Cara Puasa Ayyamul Bidl",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    },
+    {
+      "id": 56,
+      "name": "Cara Puasa Dam",
+      "category": {
+        "id": 4,
+        "name": "Puasa"
+      }
+    }
+  ],
+  "5": [
+    {
+      "id": 33,
+      "name": "Saat Menghadapi Orang Sakaratul Maut",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 34,
+      "name": "Cara Memandikan Jenazah",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 35,
+      "name": "Cara Mengafani Jenazah",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 36,
+      "name": "Cara Menshalati Jenazah",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 37,
+      "name": "Cara Mengubur Jenazah",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 38,
+      "name": "Cara Mengiringi Jenazah",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 39,
+      "name": "Bacaan Talqin untuk Jenazah",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 40,
+      "name": "Tujuan dan Keutamaan Takziah",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 41,
+      "name": "Adab-Adab Bertakziah",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 42,
+      "name": "Anjuran Ziarah Kubur",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 43,
+      "name": "Empat Motivasi Ziarah Kubur",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 44,
+      "name": "Adab-Adab dalam Berziarah Kubur",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 45,
+      "name": "Bacaan Salam kepada Ahli Kubur",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 46,
+      "name": "Qasidah Ziarah Makam Wali",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    },
+    {
+      "id": 59,
+      "name": "Larangan Duduk di Atas Kuburan",
+      "category": {
+        "id": 5,
+        "name": "Kematian & Ziarah"
+      }
+    }
+  ],
+  "6": [
+    {
+      "id": 69,
+      "name": "Definisi, Sejarah, dan Hikmah Haji",
+      "category": {
+        "id": 6,
+        "name": "Haji"
+      }
+    },
+    {
+      "id": 70,
+      "name": "Keutamaan-Keutamaan Haji",
+      "category": {
+        "id": 6,
+        "name": "Haji"
+      }
+    },
+    {
+      "id": 71,
+      "name": "Syarat Wajib Haji",
+      "category": {
+        "id": 6,
+        "name": "Haji"
+      }
+    },
+    {
+      "id": 72,
+      "name": "Hukum Haji",
+      "category": {
+        "id": 6,
+        "name": "Haji"
+      }
+    },
+    {
+      "id": 73,
+      "name": "Beda Rukun dan Wajib Haji",
+      "category": {
+        "id": 6,
+        "name": "Haji"
+      }
+    },
+    {
+      "id": 74,
+      "name": "Rukun Haji dan Penjelasannya",
+      "category": {
+        "id": 6,
+        "name": "Haji"
+      }
+    },
+    {
+      "id": 75,
+      "name": "Wajib Haji dan Penjelasannya",
+      "category": {
+        "id": 6,
+        "name": "Haji"
+      }
+    }
+  ],
+  "7": [
+    {
+      "id": 76,
+      "name": "Definisi, Sejarah, dan Hikmah Umrah",
+      "category": {
+        "id": 7,
+        "name": "Umrah"
+      }
+    },
+    {
+      "id": 77,
+      "name": "Keutamaan-Keutamaan Umrah",
+      "category": {
+        "id": 7,
+        "name": "Umrah"
+      }
+    },
+    {
+      "id": 78,
+      "name": "Hukum Umrah",
+      "category": {
+        "id": 7,
+        "name": "Umrah"
+      }
+    },
+    {
+      "id": 79,
+      "name": "Rukun Umrah dan Penjelasannya",
+      "category": {
+        "id": 7,
+        "name": "Umrah"
+      }
+    },
+    {
+      "id": 80,
+      "name": "Wajib Umrah dan Penjelasannya",
+      "category": {
+        "id": 7,
+        "name": "Umrah"
+      }
+    }
+  ]
+}

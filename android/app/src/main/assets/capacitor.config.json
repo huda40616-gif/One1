@@ -1,0 +1,8 @@
+{
+	"appId": "id.nyantri.app",
+	"appName": "Nyantri",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https"
+	}
+}
